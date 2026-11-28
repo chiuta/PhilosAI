@@ -1,535 +1,635 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CARTA-Colibri Biblioteca Locala cu A.I.+Unelte</title>
-  <style>
-    :root {
-      --bg: #f6f8fb;
-      --surface: #ffffff;
-      --surface-alt: #eef2f7;
-      --text: #16202a;
-      --muted: #4b5d73;
-      --accent: #0f5c8a;
-      --accent-dark: #093d5c;
-      --accent-soft: #e3f1fa;
-      --border: #d8e1ec;
-      --success-bg: #eaf7ef;
-      --success-text: #165b33;
-      --radius: 14px;
-      --shadow: 0 10px 30px rgba(15, 35, 58, 0.06);
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CARTA-Colibri Biblioteca Locala cu A.I.+Unelte | PhilosAI</title>
+<meta name="description" content="CARTA-Colibri: bibliotecă locală cu A.I. și unelte — CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL și MindStorm. Local-first, fără cloud extern, fără urmărire.">
+<meta property="og:title" content="CARTA-Colibri Biblioteca Locala cu A.I.+Unelte">
+<meta property="og:description" content="Din fotografie sau scanare la document OCRizat, căutabil și structurat — local, fără cloud extern.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://philosai.net/">
+<meta name="theme-color" content="#005a9c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpolygon points='24,3 44,12 40,34 24,45 8,34 4,12' fill='%23005a9c'/%3E%3Cpolygon points='24,10 37,16 34,31 24,38 14,31 11,16' fill='%23008ed4'/%3E%3Cpolygon points='24,16 31,28 17,28' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --blue:#005a9c; --deep:#04488d; --mid:#0a74b8; --sky:#008ed4; --ice:#cfe9f7; --mist:#f1f7fc;
+  --text:#444; --line:#d3e3ef; --white:#fff;
+  --head:"Titillium Web","Segoe UI","Helvetica Neue",Roboto,Arial,sans-serif;
+  --body:Roboto,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --grad:linear-gradient(to top,var(--mid) 0%,var(--deep) 50%,var(--mid) 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);font-size:17px;line-height:1.65;color:var(--text);background:#fff}
+a{color:var(--blue)}
+img,svg{max-width:100%}
+.skip{position:absolute;left:-999px;top:0;background:var(--blue);color:#fff;padding:10px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{scroll-margin-top:84px}
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+/* Header */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--blue);margin-right:auto}
+.brand svg{width:46px;height:46px;flex:none}
+.brand b{display:block;font-family:var(--head);font-size:1.6rem;letter-spacing:.06em;line-height:1}
+.brand small{display:block;font-family:var(--head);font-size:.74rem;font-weight:700;letter-spacing:.12em;color:var(--sky);text-transform:uppercase;margin-top:3px}
+.nav{display:flex;gap:6px;align-items:center}
+.nav a{position:relative;z-index:0;font-family:var(--head);font-weight:600;font-size:1.02rem;text-transform:uppercase;letter-spacing:.03em;color:var(--blue);text-decoration:none;padding:8px 14px}
+.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.nav a.on::before{content:"";position:absolute;left:0;top:-4px;width:40px;height:40px;background:var(--ice);clip-path:polygon(0 0,100% 100%,0 100%);z-index:-1}
+.lang{position:relative}
+.lang>button,.burger{font:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--blue);border-radius:5px;padding:7px 12px;font-family:var(--head);font-weight:700;letter-spacing:.04em}
+.lang>button:hover,.burger:hover{background:var(--mist)}
+.lang ul{position:absolute;right:0;top:calc(100% + 6px);list-style:none;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 28px rgba(4,72,141,.18);min-width:160px;padding:6px;display:none}
+.lang.open ul{display:block}
+.lang li button{width:100%;text-align:left;border:0;background:none;font:inherit;padding:8px 10px;border-radius:4px;cursor:pointer;color:var(--text)}
+.lang li button:hover,.lang li button[aria-current="true"]{background:var(--ice);color:var(--blue)}
+.burger{display:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
+/* Hero */
+.banner{display:block;width:100%;height:clamp(130px,19vw,230px);background:var(--deep)}
+.hero{text-align:center;padding:46px 0 28px}
+.badge{display:inline-block;background:var(--ice);color:var(--blue);font-family:var(--head);font-weight:700;font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:20px}
+h1,h2,h3{font-family:var(--head);color:var(--blue);line-height:1.15}
+h1{font-size:clamp(1.9rem,4.6vw,3.1rem);text-transform:uppercase;font-weight:700;max-width:920px;margin:0 auto 18px}
+.lead{font-size:1.2rem;max-width:780px;margin:0 auto 24px}
+.pledges{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;margin-bottom:30px;font-family:var(--head);font-weight:700;font-size:1.12rem;color:var(--deep)}
+.pledges span::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;background:var(--sky);clip-path:polygon(0 0,100% 50%,0 100%)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;font-family:var(--head);font-weight:700;font-size:1rem;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;padding:11px 22px;border-radius:5px;border:2px solid var(--blue);background:var(--blue);color:#fff;transition:background .15s,color .15s}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.alt{background:#fff;color:var(--blue)}
+.btn.alt:hover{background:var(--ice)}
+.btn.sm{font-size:.88rem;padding:7px 16px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:46px;text-align:left}
+.pillar{border-top:5px solid var(--sky);background:var(--mist);padding:22px 24px 24px;border-radius:0 0 8px 8px}
+.pillar .lab{font-family:var(--head);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);font-size:.85rem}
+.pillar h3{font-size:1.5rem;text-transform:uppercase;margin:4px 0 8px}
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
+/* Sections */
+.pad{padding:68px 0}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(1.6rem,3.4vw,2.3rem);text-transform:uppercase;margin-bottom:10px}
+.grad{background:var(--grad);color:#fff}
+.grad h2,.grad h3{color:#fff}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:24px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 10px 28px rgba(4,72,141,.08)}
+.card-top{display:flex;align-items:center;gap:14px;background:var(--grad);color:#fff;padding:18px 22px}
+.card-top svg{width:44px;height:44px;flex:none;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card-top .lab{display:block;font-family:var(--head);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.95}
+.card-top h3{color:#fff;font-size:1.55rem}
+.card-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--head);font-weight:700;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;background:var(--ice);color:var(--blue);padding:3px 10px;border-radius:4px}
+.chip.st{background:#fff3cd;color:#6b4e00}
+.card ul{list-style:none}
+.card li{position:relative;padding-left:24px;margin-bottom:6px;font-size:.97rem}
+.card li::before{content:"";position:absolute;left:2px;top:.5em;width:9px;height:9px;background:var(--sky);clip-path:polygon(0 0,100% 50%,0 100%)}
+.card .btns{justify-content:flex-start;margin-top:auto;padding-top:6px}
 
-    a:hover {
-      text-decoration: underline;
-    }
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.step{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:20px 18px;position:relative}
+.step .num{font-family:var(--head);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#bfe6fb}
+.step h3{font-size:1.35rem;text-transform:uppercase;margin:4px 0 6px}
+.step p{font-size:.95rem;color:#fff}
+.grad .sec-head p{color:#fff}
 
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+.advs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:20px}
+.adv{display:flex;gap:16px;border:1px solid var(--line);border-radius:10px;padding:20px;background:#fff}
+.adv i{flex:none;width:34px;height:34px;background:var(--blue);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:flex}
+.adv i::after{content:"";margin:auto;width:12px;height:7px;border-left:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.adv h3{font-size:1.2rem;margin-bottom:4px}
+.adv p{font-size:.95rem}
 
-    /* Header & Hero */
-    header {
-      background: linear-gradient(135deg, #092c42 0%, #0f5c8a 100%);
-      color: #ffffff;
-      padding: 24px 0 64px;
-    }
+.team p{margin-bottom:10px;max-width:820px}
+.team strong{color:#fff}
 
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      padding-bottom: 36px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
-    }
+footer{background:var(--grad);color:#fff;padding:44px 0 34px}
+footer a{color:#fff}
+.foot{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start}
+.foot b{font-family:var(--head);font-size:1.25rem;letter-spacing:.06em;text-transform:uppercase}
+.foot ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px}
+.foot small{display:block;margin-top:6px;opacity:.9}
 
-    .brand {
-      font-weight: 700;
-      font-size: 1.05rem;
-      letter-spacing: 0.2px;
-      color: #ffffff;
-    }
-
-    .nav-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-size: 0.95rem;
-    }
-
-    .nav-links a {
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    .nav-links a:hover {
-      color: #ffffff;
-    }
-
-    .hero {
-      padding-top: 44px;
-      max-width: 820px;
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.15);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      color: #ffffff;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 18px;
-    }
-
-    h1 {
-      font-size: clamp(1.9rem, 4vw, 2.9rem);
-      line-height: 1.2;
-      margin-bottom: 16px;
-      font-weight: 800;
-    }
-
-    .hero p {
-      font-size: 1.1rem;
-      color: rgba(255, 255, 255, 0.92);
-      margin-bottom: 26px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: transform 0.15s ease, background 0.15s ease;
-    }
-
-    .btn-primary {
-      background: #ffffff;
-      color: var(--accent-dark);
-    }
-
-    .btn-primary:hover {
-      background: #eef6fc;
-      text-decoration: none;
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.12);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-    }
-
-    .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.2);
-      text-decoration: none;
-    }
-
-    /* Sections */
-    main {
-      padding: 56px 0 72px;
-    }
-
-    section {
-      margin-bottom: 56px;
-    }
-
-    .section-header {
-      margin-bottom: 24px;
-    }
-
-    .section-header h2 {
-      font-size: 1.7rem;
-      color: var(--text);
-      margin-bottom: 8px;
-    }
-
-    .section-header p {
-      color: var(--muted);
-      max-width: 760px;
-    }
-
-    /* Cards & Grid */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
-      box-shadow: var(--shadow);
-    }
-
-    .card-tag {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 4px 10px;
-      border-radius: 6px;
-      margin-bottom: 12px;
-    }
-
-    .card h3 {
-      font-size: 1.2rem;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.96rem;
-      margin-bottom: 12px;
-    }
-
-    .card ul {
-      padding-left: 18px;
-      color: var(--text);
-      font-size: 0.94rem;
-    }
-
-    .card li {
-      margin-bottom: 6px;
-    }
-
-    /* Architecture Pipeline */
-    .pipeline {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 14px;
-      align-items: stretch;
-    }
-
-    .step {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--accent);
-      border-radius: var(--radius);
-      padding: 18px;
-      box-shadow: var(--shadow);
-    }
-
-    .step-num {
-      font-weight: 800;
-      color: var(--accent);
-      font-size: 0.85rem;
-      margin-bottom: 6px;
-    }
-
-    .step h4 {
-      font-size: 1.05rem;
-      margin-bottom: 8px;
-    }
-
-    .step p {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    /* Advantages list */
-    .advantage-item {
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px 20px;
-      box-shadow: var(--shadow);
-    }
-
-    .check {
-      flex: 0 0 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: var(--success-bg);
-      color: var(--success-text);
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 2px;
-    }
-
-    .advantage-item h4 {
-      font-size: 1rem;
-      margin-bottom: 4px;
-    }
-
-    .advantage-item p {
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
-
-    /* Team & OpenData box */
-    .callout {
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      border-left: 5px solid var(--accent);
-      border-radius: var(--radius);
-      padding: 24px;
-    }
-
-    .callout h3 {
-      margin-bottom: 10px;
-      font-size: 1.2rem;
-    }
-
-    .callout p {
-      color: var(--muted);
-      margin-bottom: 12px;
-    }
-
-    footer {
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-      padding: 28px 0;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 14px;
-    }
-  </style>
+@media (max-width:980px){
+  .burger{display:block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:8px 22px 16px;gap:0}
+  .nav.open{display:flex}
+  .nav a{padding:12px 6px;border-bottom:1px solid var(--mist)}
+  .nav a.on::before{left:-6px;top:0;height:100%;width:34px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .pad{padding:48px 0}
+  .brand b{font-size:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <nav>
-        <div class="brand">CARTA-Colibri Biblioteca Locala cu A.I.+Unelte</div>
-        <div class="nav-links">
-          <a href="#arhitectura">Arhitectura</a>
-          <a href="#flux">Fluxul de lucru</a>
-          <a href="#avantaje">Avantaje</a>
-          <a href="#unelte">Unelte &amp; OpenData</a>
-        </div>
-      </nav>
+<a class="skip" href="#main">Sari la conținut</a>
 
-      <div class="hero">
-        <span class="badge">Local-First &bull; AI Local &bull; PDF OCRizat &bull; OpenData</span>
-        <h1>CARTA-Colibri Biblioteca Locala cu A.I.+Unelte</h1>
-        <p>
-          Bibliotecă locală și spațiu de lucru pentru documente și date deschise, construit pe arhitectura
-          <strong>Colibri Companion</strong>, cu <strong>LegatorOCR</strong> ca add-on dedicat pentru adăugarea
-          scanărilor OCRizate (de obicei PDF) în librăria <strong>CartaColibri</strong> — fără trimiterea
-          documentelor sensibile în cloud-uri externe.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#arhitectura">Explorează arhitectura</a>
-          <a class="btn btn-secondary" href="https://cartacolibri.chiuta.ro" target="_blank" rel="noopener">CartaColibri</a>
-          <a class="btn btn-secondary" href="https://colibri-companion.chiuta.ro" target="_blank" rel="noopener">Colibri Companion</a>
-          <a class="btn btn-secondary" href="https://legatorocr.chiuta.ro" target="_blank" rel="noopener">LegatorOCR Add-on</a>
-        </div>
-      </div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#acasa" aria-label="PhilosAI — CARTA-Colibri">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><polygon points="24,3 44,12 40,34 24,45 8,34 4,12" fill="#005a9c"/><polygon points="24,10 37,16 34,31 24,38 14,31 11,16" fill="#008ed4"/><polygon points="24,16 31,28 17,28" fill="#fff"/></svg>
+      <span><b>PHILOSAI</b><small>CARTA-Colibri</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Meniu">
+      <a href="#acasa" class="on" data-i="n_home">Acasă</a>
+      <a href="#aplicatii" data-i="n_apps">Aplicații</a>
+      <a href="#flux" data-i="n_flow">Flux</a>
+      <a href="#avantaje" data-i="n_adv">Avantaje</a>
+      <a href="#echipa" data-i="n_team">Echipa</a>
+    </nav>
+    <div class="lang" id="lang">
+      <button type="button" aria-haspopup="true" aria-expanded="false" aria-label="Limba / Language"><span aria-hidden="true">🌐</span> <span id="langcode">RO</span></button>
+      <ul id="langlist"></ul>
     </div>
-  </header>
+    <button class="burger" id="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="Meniu">☰</button>
+  </div>
+</header>
 
-  <main class="container">
-    <!-- Componentele arhitecturii -->
-    <section id="arhitectura">
-      <div class="section-header">
-        <h2>Componentele arhitecturii</h2>
-        <p>
-          Fiecare componentă are un rol clar, astfel încât documentele scanate să devină resurse locale
-          căutabile, structurate și reutilizabile în formate deschise.
-        </p>
-      </div>
+<svg class="banner" viewBox="0 0 1200 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#04488d"/><stop offset="1" stop-color="#0a74b8"/></linearGradient></defs>
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <polygon points="0,0 220,0 120,110" fill="#fff" opacity=".10"/>
+  <polygon points="220,0 430,0 310,140 120,110" fill="#fff" opacity=".18"/>
+  <polygon points="0,0 120,110 0,200" fill="#008ed4" opacity=".6"/>
+  <polygon points="120,110 310,140 200,240 0,200" fill="#fff" opacity=".08"/>
+  <polygon points="430,0 640,0 520,120 310,140" fill="#008ed4" opacity=".55"/>
+  <polygon points="310,140 520,120 470,240 200,240" fill="#fff" opacity=".14"/>
+  <polygon points="640,0 860,0 760,100 520,120" fill="#fff" opacity=".12"/>
+  <polygon points="520,120 760,100 700,240 470,240" fill="#008ed4" opacity=".5"/>
+  <polygon points="860,0 1060,0 960,130 760,100" fill="#008ed4" opacity=".6"/>
+  <polygon points="760,100 960,130 900,240 700,240" fill="#fff" opacity=".16"/>
+  <polygon points="1060,0 1200,0 1200,150 960,130" fill="#fff" opacity=".10"/>
+  <polygon points="960,130 1200,150 1200,240 900,240" fill="#008ed4" opacity=".45"/>
+  <circle cx="600" cy="120" r="70" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="7" stroke-dasharray="330 110" stroke-linecap="round"/>
+  <polygon points="600,82 628,128 572,128" fill="#fff" opacity=".85"/>
+</svg>
 
-      <div class="grid-3">
-        <article class="card">
-          <span class="card-tag">1. Bibliotecă &amp; Interfață</span>
-          <h3>CartaColibri</h3>
-          <p><a href="https://cartacolibri.chiuta.ro" target="_blank" rel="noopener">cartacolibri.chiuta.ro</a></p>
-          <p>
-            Aplicația și librăria locală în care sunt organizate, consultate, revizuite și valorificate
-            documentele adăugate — inclusiv scanările OCRizate (de obicei PDF) — împreună cu uneltele locale și AI.
-          </p>
-          <ul>
-            <li>Organizare centralizată în librăria locală</li>
-            <li>Revizuire și structurare a conținutului extras</li>
-            <li>Export în formate deschise (OpenData)</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <span class="card-tag">2. Orchestrare Local-First</span>
-          <h3>Colibri Companion</h3>
-          <p><a href="https://colibri-companion.chiuta.ro" target="_blank" rel="noopener">colibri-companion.chiuta.ro</a></p>
-          <p>
-            Arhitectura de bază care susține rularea locală și integrarea uneltelor și modelelor AI pe
-            infrastructura utilizatorului, păstrând controlul asupra datelor și resurselor locale.
-          </p>
-          <ul>
-            <li>Execuție locală, fără dependență de cloud extern</li>
-            <li>Coordonare curată între unelte și modele AI locale</li>
-            <li>Suport pentru fluxuri reproductibile</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <span class="card-tag">3. Add-on OCR</span>
-          <h3>LegatorOCR</h3>
-          <p><a href="https://legatorocr.chiuta.ro" target="_blank" rel="noopener">legatorocr.chiuta.ro</a></p>
-          <p>
-            Add-on dedicat pentru <strong>CartaColibri</strong> care procesează scanări și adaugă documente
-            OCRizate — de regulă în format <strong>PDF</strong> — direct în librăria locală.
-          </p>
-          <ul>
-            <li>Transformă scanările în PDF-uri OCRizate</li>
-            <li>Adaugă documentele procesate în librăria CartaColibri</li>
-            <li>Pregătește textul pentru căutare și structurare OpenData</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- Fluxul de lucru -->
-    <section id="flux">
-      <div class="section-header">
-        <h2>Cum funcționează fluxul cap-coadă</h2>
-        <p>
-          De la pagina scanată brută până la un document OCRizat și un set de date deschise păstrate local.
-        </p>
-      </div>
-
-      <div class="pipeline">
-        <div class="step">
-          <div class="step-num">PASUL 1</div>
-          <h4>Scanare &amp; Intrare</h4>
-          <p>Documente scanate sau imagini de pagini pregătite pentru recunoaștere optică a caracterelor.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">PASUL 2</div>
-          <h4>LegatorOCR Add-on</h4>
-          <p>Rulează OCR-ul și adaugă scanările OCRizate (de obicei PDF) în librăria CartaColibri.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">PASUL 3</div>
-          <h4>Colibri Companion &amp; AI Local</h4>
-          <p>Susține rularea locală și asistența AI pentru structurare, curățare și organizare fără cloud extern.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">PASUL 4</div>
-          <h4>Librăria &amp; OpenData</h4>
-          <p>Revizuire în CartaColibri și export în formate deschise, reutilizabile și ușor de partajat.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Avantaje -->
-    <section id="avantaje">
-      <div class="section-header">
-        <h2>Avantajele arhitecturii noastre</h2>
-        <p>
-          De ce este mai potrivită o bibliotecă locală cu AI și add-on OCR decât soluțiile cloud închise.
-        </p>
-      </div>
-
-      <div class="grid-2">
-        <div class="advantage-item">
-          <div class="check">&#10003;</div>
-          <div>
-            <h4>Confidențialitate și suveranitatea datelor</h4>
-            <p>Documentele sensibile, arhivele sau notițele de lucru rămân local, fără a fi trimise obligatoriu către API-uri cloud terțe.</p>
-          </div>
-        </div>
-
-        <div class="advantage-item">
-          <div class="check">&#10003;</div>
-          <div>
-            <h4>PDF-uri OCRizate integrate direct în librărie</h4>
-            <p>Add-on-ul LegatorOCR leagă direct procesarea OCR de librăria CartaColibri, evitând pașii manuali dispersați între unelte.</p>
-          </div>
-        </div>
-
-        <div class="advantage-item">
-          <div class="check">&#10003;</div>
-          <div>
-            <h4>AI Local + Unelte modulare</h4>
-            <p>Arhitectura Colibri Companion permite combinarea capabilităților AI locale cu unelte dedicate, fără blocarea într-un singur furnizor.</p>
-          </div>
-        </div>
-
-        <div class="advantage-item">
-          <div class="check">&#10003;</div>
-          <div>
-            <h4>Orientare către OpenData și formate deschise</h4>
-            <p>Conținutul extras din documente poate fi verificat și transformat în structuri de date deschise, curate și refolosibile.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Unelte, ghiduri si echipa -->
-    <section id="unelte">
-      <div class="callout">
-        <h3>Biblioteca locală de unelte, ghiduri și resurse</h3>
-        <p>
-          Pagina <strong>„CARTA-Colibri Biblioteca Locala cu A.I.+Unelte”</strong> reunește prezentarea arhitecturii,
-          ghidurile practice de utilizare și fluxurile de lucru pentru lucrul local cu PDF-uri OCRizate și AI.
-        </p>
-        <p>
-          <strong>Echipa și rolurile în proiect:</strong> Alex Chiuta (dezvoltare tehnică — CartaColibri, Colibri Companion și add-on-ul LegatorOCR) &bull; Alexandru Dumbravă (audit de securitate, confidențialitate și calitate, scenarii de testare și ghiduri/documentație deschisă).
-        </p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <div><strong>CARTA-Colibri Biblioteca Locala cu A.I.+Unelte</strong></div>
-      <div>
-        <a href="https://cartacolibri.chiuta.ro" target="_blank" rel="noopener">cartacolibri.chiuta.ro</a> &bull;
-        <a href="https://colibri-companion.chiuta.ro" target="_blank" rel="noopener">colibri-companion.chiuta.ro</a> &bull;
-        <a href="https://legatorocr.chiuta.ro" target="_blank" rel="noopener">legatorocr.chiuta.ro</a>
-      </div>
+<main id="main">
+<section id="acasa" class="hero">
+  <div class="wrap">
+    <span class="badge" data-i="badge">Local-first • AI local • PDF OCRizat • OpenData</span>
+    <h1 data-i="h1">CARTA-Colibri: biblioteca ta locală cu A.I. și unelte</h1>
+    <p class="lead" data-i="lead">De la o fotografie sau o scanare la un document OCRizat, căutabil și structurat — pe calculatorul tău, fără să trimiți documentele în cloud-uri externe.</p>
+    <div class="pledges"><span data-i="b1">Documentele rămân la tine.</span><span data-i="b2">AI-ul rulează local.</span><span data-i="b3">Datele ies în formate deschise.</span></div>
+    <div class="btns">
+      <a class="btn" href="#aplicatii" data-i="cta1">Vezi aplicațiile</a>
+      <a class="btn alt" href="#flux" data-i="cta2">Cum funcționează</a>
     </div>
-  </footer>
+    <div class="pillars">
+      <div class="pillar"><span class="lab">01</span><h3 data-i="p1_t">Captează</h3><p data-i="p1_d">Fotografiezi sau scanezi. PORUMBEL aduce pozele din telefon, LegatorOCR le transformă în PDF-uri OCRizate.</p></div>
+      <div class="pillar"><span class="lab">02</span><h3 data-i="p2_t">Înțelege</h3><p data-i="p2_d">Colibri Companion rulează modele AI locale, iar CartaColibri le folosește peste biblioteca ta.</p></div>
+      <div class="pillar"><span class="lab">03</span><h3 data-i="p3_t">Păstrează</h3><p data-i="p3_d">Revizuiești, organizezi și exporți în formate deschise (OpenData).</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="aplicatii" class="pad" style="background:var(--mist)">
+  <div class="wrap">
+    <div class="sec-head"><h2 data-i="apps_h">Cinci aplicații, un singur flux</h2><p data-i="apps_p">Fiecare are un rol clar: documentele devin resurse locale căutabile, structurate și reutilizabile.</p></div>
+    <div class="apps">
+
+      <article class="card">
+        <div class="card-top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 012-2h12v15H6a2 2 0 00-2 2V5z"/><path d="M4 20a2 2 0 002 2h12M8 7h6M8 11h6"/></svg>
+          <div><span class="lab" data-i="a1_tag">Bibliotecă și interfață</span><h3>CartaColibri</h3></div>
+        </div>
+        <div class="card-body">
+          <div class="chips"><span class="chip">Rust</span><span class="chip">MIT</span></div>
+          <p data-i="a1_d">Aplicația și librăria locală în care sunt organizate, consultate și revizuite documentele — inclusiv scanările OCRizate — împreună cu uneltele locale și AI.</p>
+          <ul><li data-i="a1_1">Organizare centralizată în librăria locală</li><li data-i="a1_2">Revizuire și structurare a conținutului extras</li><li data-i="a1_3">Export în formate deschise (OpenData)</li></ul>
+          <div class="btns"><a class="btn sm" href="https://cartacolibri.chiuta.ro" target="_blank" rel="noopener" data-i="btn_site">Site</a><a class="btn sm alt" href="https://github.com/chiuta/CartaColibri" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 14.5c4 0 6.200-3 8-6.500 1 3 3 5 6.500 5l4.500-2-3.500 5.500c-1.500 3-4.500 5-8.500 5-4 0-6-3-7-7z"/><path d="M17 11.500l-.01 0M10 8c0-2 1-4 3-5"/></svg>
+          <div><span class="lab" data-i="a2_tag">Orchestrare local-first</span><h3>Colibri Companion</h3></div>
+        </div>
+        <div class="card-body">
+          <div class="chips"><span class="chip">Rust</span></div>
+          <p data-i="a2_d">Arhitectura de bază pentru rularea locală și integrarea uneltelor și modelelor AI pe calculatorul tău, cu control asupra datelor.</p>
+          <ul><li data-i="a2_1">Execuție locală, fără dependență de cloud extern</li><li data-i="a2_2">Coordonare între unelte și modele AI locale</li><li data-i="a2_3">Suport pentru fluxuri reproductibile</li></ul>
+          <div class="btns"><a class="btn sm" href="https://colibri-companion.chiuta.ro" target="_blank" rel="noopener" data-i="btn_site">Site</a><a class="btn sm alt" href="https://github.com/chiuta/colibri-companion" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5a1 1 0 011-1h3M16 4h3a1 1 0 011 1v3M20 16v3a1 1 0 01-1 1h-3M8 20H5a1 1 0 01-1-1v-3M4 12h16"/></svg>
+          <div><span class="lab" data-i="a3_tag">Add-on OCR</span><h3>LegatorOCR</h3></div>
+        </div>
+        <div class="card-body">
+          <div class="chips"><span class="chip">Windows · macOS · Linux</span></div>
+          <p data-i="a3_d">Add-on pentru CartaColibri care procesează scanări și adaugă documente OCRizate, de regulă PDF, direct în librăria locală.</p>
+          <ul><li data-i="a3_1">Transformă scanările în PDF-uri OCRizate</li><li data-i="a3_2">Adaugă documentele în librăria CartaColibri</li><li data-i="a3_3">Pregătește textul pentru căutare și OpenData</li></ul>
+          <div class="btns"><a class="btn sm" href="https://legatorocr.chiuta.ro" target="_blank" rel="noopener" data-i="btn_site">Site</a><a class="btn sm alt" href="https://github.com/chiuta/LegatorOCR" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="2.500" width="9" height="17" rx="2"/><path d="M7.500 16.500h.01M15 9h6M18.500 6l3 3-3 3M13 20.500h8"/></svg>
+          <div><span class="lab" data-i="a4_tag">Captură de pe telefon</span><h3>PORUMBEL</h3></div>
+        </div>
+        <div class="card-body">
+          <div class="chips"><span class="chip">Rust</span><span class="chip st">alpha</span></div>
+          <p data-i="a4_d">Trimite automat fotografiile făcute cu Open Camera pe telefon într-un dosar de pe calculator, gata de deschis în LegatorOCR.</p>
+          <ul><li data-i="a4_1">Transfer prin Wi-Fi (WebDAV), ADB sau dosar sincronizat</li><li data-i="a4_2">Fără serviciu cloud obligatoriu</li><li data-i="a4_3">Din telefon direct în fluxul LegatorOCR</li></ul>
+          <div class="btns"><a class="btn sm" href="https://porumbel.chiuta.ro" target="_blank" rel="noopener" data-i="btn_site">Site</a><a class="btn sm alt" href="https://github.com/chiuta/PORUMBEL" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3M9 21h6"/></svg>
+          <div><span class="lab" data-i="a5_tag">Notițe de ședință</span><h3>MindStorm</h3></div>
+        </div>
+        <div class="card-body">
+          <div class="chips"><span class="chip">Android</span><span class="chip st" data-i="st_wip">în lucru</span></div>
+          <p data-i="a5_d">Aplicație Android pentru notițe audio la ședințe între asociați: textul scris rămâne evidența discuției.</p>
+          <ul><li data-i="a5_1">Notițe sortate: „important”, „de principiu”, „idee de probă”</li><li data-i="a5_2">Înregistrare și transcriere a discuției</li><li data-i="a5_3">Rapoarte exportate în CartaColibri</li></ul>
+          <div class="btns"><a class="btn sm alt" href="https://github.com/chiuta/MindStorm" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="flux" class="pad grad">
+  <div class="wrap">
+    <div class="sec-head"><h2 data-i="flow_h">Cum funcționează, cap-coadă</h2><p data-i="flow_p">De la fotografia brută la un set de date deschise, păstrat local.</p></div>
+    <div class="flow">
+      <div class="step"><span class="num"><span data-i="step">Pasul</span> 1</span><h3 data-i="f1_t">Captură</h3><p data-i="f1_d">PORUMBEL aduce fotografiile din telefon sau le scanezi.</p></div>
+      <div class="step"><span class="num"><span data-i="step">Pasul</span> 2</span><h3 data-i="f2_t">OCR</h3><p data-i="f2_d">LegatorOCR îndreaptă paginile și le face PDF căutabil.</p></div>
+      <div class="step"><span class="num"><span data-i="step">Pasul</span> 3</span><h3 data-i="f3_t">AI local</h3><p data-i="f3_d">Colibri Companion rulează modelele pe calculatorul tău.</p></div>
+      <div class="step"><span class="num"><span data-i="step">Pasul</span> 4</span><h3 data-i="f4_t">Bibliotecă</h3><p data-i="f4_d">CartaColibri organizează, caută și revizuiește.</p></div>
+      <div class="step"><span class="num"><span data-i="step">Pasul</span> 5</span><h3 data-i="f5_t">OpenData</h3><p data-i="f5_d">Export în formate deschise; MindStorm adaugă rapoartele ședințelor.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="avantaje" class="pad">
+  <div class="wrap">
+    <div class="sec-head"><h2 data-i="adv_h">De ce local, nu cloud</h2><p data-i="adv_p">De ce este mai potrivită o bibliotecă locală cu AI și add-on OCR decât soluțiile cloud închise.</p></div>
+    <div class="advs">
+      <div class="adv"><i aria-hidden="true"></i><div><h3 data-i="v1_t">Confidențialitate și suveranitatea datelor</h3><p data-i="v1_d">Documentele sensibile, arhivele și notițele de lucru rămân local, fără să fie trimise către API-uri cloud terțe.</p></div></div>
+      <div class="adv"><i aria-hidden="true"></i><div><h3 data-i="v2_t">PDF-uri OCRizate direct în librărie</h3><p data-i="v2_d">LegatorOCR leagă procesarea OCR de CartaColibri și evită pașii manuali împrăștiați între unelte.</p></div></div>
+      <div class="adv"><i aria-hidden="true"></i><div><h3 data-i="v3_t">AI local și unelte modulare</h3><p data-i="v3_d">Colibri Companion combină capabilitățile AI locale cu unelte dedicate, fără blocare la un singur furnizor.</p></div></div>
+      <div class="adv"><i aria-hidden="true"></i><div><h3 data-i="v4_t">Formate deschise</h3><p data-i="v4_d">Conținutul extras poate fi verificat și transformat în date deschise, curate și refolosibile.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="echipa" class="pad grad team">
+  <div class="wrap">
+    <div class="sec-head"><h2 data-i="team_h">Echipa și rolurile</h2></div>
+    <p data-i="team_p1">Alex Chiuta — dezvoltare tehnică: CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL și MindStorm.</p>
+    <p data-i="team_p2">Alexandru Dumbravă — audit de securitate, confidențialitate și calitate, scenarii de testare, ghiduri și documentație deschisă.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>PhilosAI · CARTA-Colibri</b><small data-i="foot">Fără cookie-uri, fără urmărire.</small></div>
+    <ul>
+      <li><a href="https://cartacolibri.chiuta.ro" target="_blank" rel="noopener">CartaColibri</a></li>
+      <li><a href="https://colibri-companion.chiuta.ro" target="_blank" rel="noopener">Colibri Companion</a></li>
+      <li><a href="https://legatorocr.chiuta.ro" target="_blank" rel="noopener">LegatorOCR</a></li>
+      <li><a href="https://porumbel.chiuta.ro" target="_blank" rel="noopener">PORUMBEL</a></li>
+      <li><a href="https://github.com/chiuta/MindStorm" target="_blank" rel="noopener">MindStorm</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('[data-i]'));
+  var L={ro:{}};
+  els.forEach(function(e){L.ro[e.getAttribute('data-i')]=e.textContent;});
+  L.ro.n_home="Acasă";
+
+  L.en={
+    n_home:"Home",n_apps:"Apps",n_flow:"Workflow",n_adv:"Benefits",n_team:"Team",
+    badge:"Local-first • Local AI • OCR'd PDF • OpenData",
+    h1:"CARTA-Colibri: your local library with A.I. and tools",
+    lead:"From a photo or a scan to an OCR'd, searchable, structured document — on your own computer, without sending your documents to external clouds.",
+    b1:"Your documents stay with you.",b2:"AI runs locally.",b3:"Data leaves in open formats.",
+    cta1:"See the apps",cta2:"How it works",
+    p1_t:"Capture",p1_d:"Photograph or scan. PORUMBEL brings the photos from your phone, LegatorOCR turns them into OCR'd PDFs.",
+    p2_t:"Understand",p2_d:"Colibri Companion runs local AI models, and CartaColibri puts them to work over your library.",
+    p3_t:"Keep",p3_d:"Review, organise and export in open formats (OpenData).",
+    apps_h:"Five apps, one workflow",apps_p:"Each has a clear role, so documents become searchable, structured, reusable local resources.",
+    a1_tag:"Library & interface",a1_d:"The app and local library where documents are organised, consulted and reviewed — including OCR'd scans — together with local tools and AI.",
+    a1_1:"Centralised organisation in the local library",a1_2:"Review and structuring of extracted content",a1_3:"Export in open formats (OpenData)",
+    a2_tag:"Local-first orchestration",a2_d:"The core architecture for running and integrating tools and AI models locally on your computer, keeping control of your data.",
+    a2_1:"Local execution, no external cloud dependency",a2_2:"Coordination between local tools and AI models",a2_3:"Support for reproducible workflows",
+    a3_tag:"OCR add-on",a3_d:"An add-on for CartaColibri that processes scans and adds OCR'd documents, usually PDF, straight into the local library.",
+    a3_1:"Turns scans into OCR'd PDFs",a3_2:"Adds the documents to the CartaColibri library",a3_3:"Prepares text for search and OpenData",
+    a4_tag:"Capture from your phone",a4_d:"Automatically sends photos taken with Open Camera on your phone to a folder on your computer, ready to open in LegatorOCR.",
+    a4_1:"Transfer over Wi-Fi (WebDAV), ADB or a synced folder",a4_2:"No mandatory cloud service",a4_3:"From phone straight into the LegatorOCR workflow",
+    a5_tag:"Meeting notes",a5_d:"An Android app for audio notes at meetings between associates: the written text remains the record of the discussion.",
+    a5_1:"Notes sorted as “important”, “in principle”, “trial idea”",a5_2:"Recording and transcription of the discussion",a5_3:"Reports exported to CartaColibri",
+    btn_site:"Website",st_wip:"in progress",
+    flow_h:"How it works, end to end",flow_p:"From the raw photo to an open dataset, kept local.",step:"Step",
+    f1_t:"Capture",f1_d:"PORUMBEL brings the photos from your phone, or you scan.",
+    f2_t:"OCR",f2_d:"LegatorOCR straightens the pages and makes a searchable PDF.",
+    f3_t:"Local AI",f3_d:"Colibri Companion runs the models on your computer.",
+    f4_t:"Library",f4_d:"CartaColibri organises, searches and reviews.",
+    f5_t:"OpenData",f5_d:"Export in open formats; MindStorm adds meeting reports.",
+    adv_h:"Why local, not cloud",adv_p:"Why a local library with AI and an OCR add-on suits better than closed cloud solutions.",
+    v1_t:"Privacy and data sovereignty",v1_d:"Sensitive documents, archives and working notes stay local, never sent to third-party cloud APIs.",
+    v2_t:"OCR'd PDFs straight into the library",v2_d:"LegatorOCR links OCR processing to CartaColibri and avoids manual steps scattered across tools.",
+    v3_t:"Local AI and modular tools",v3_d:"Colibri Companion combines local AI capabilities with dedicated tools, with no lock-in to a single vendor.",
+    v4_t:"Open formats",v4_d:"Extracted content can be checked and turned into clean, reusable open data.",
+    team_h:"Team and roles",
+    team_p1:"Alex Chiuta — technical development: CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL and MindStorm.",
+    team_p2:"Alexandru Dumbravă — security, privacy and quality audit, test scenarios, open guides and documentation.",
+    foot:"No cookies, no tracking."
+  };
+
+  L.fr={
+    n_home:"Accueil",n_apps:"Applications",n_flow:"Flux",n_adv:"Avantages",n_team:"Équipe",
+    badge:"Local-first • IA locale • PDF océrisé • OpenData",
+    h1:"CARTA-Colibri : votre bibliothèque locale avec I.A. et outils",
+    lead:"D'une photo ou d'un scan à un document océrisé, interrogeable et structuré — sur votre ordinateur, sans envoyer vos documents vers des clouds externes.",
+    b1:"Vos documents restent chez vous.",b2:"L'IA tourne en local.",b3:"Les données sortent en formats ouverts.",
+    cta1:"Voir les applications",cta2:"Comment ça marche",
+    p1_t:"Capturer",p1_d:"Vous photographiez ou scannez. PORUMBEL amène les photos du téléphone, LegatorOCR les transforme en PDF océrisés.",
+    p2_t:"Comprendre",p2_d:"Colibri Companion exécute des modèles d'IA locaux, et CartaColibri les met au service de votre bibliothèque.",
+    p3_t:"Conserver",p3_d:"Vous relisez, organisez et exportez en formats ouverts (OpenData).",
+    apps_h:"Cinq applications, un seul flux",apps_p:"Chacune a un rôle clair : les documents deviennent des ressources locales interrogeables, structurées et réutilisables.",
+    a1_tag:"Bibliothèque et interface",a1_d:"L'application et la bibliothèque locale où les documents — scans océrisés compris — sont organisés, consultés et relus, avec les outils locaux et l'IA.",
+    a1_1:"Organisation centralisée dans la bibliothèque locale",a1_2:"Relecture et structuration du contenu extrait",a1_3:"Export en formats ouverts (OpenData)",
+    a2_tag:"Orchestration local-first",a2_d:"L'architecture de base pour exécuter et intégrer outils et modèles d'IA sur votre ordinateur, en gardant le contrôle de vos données.",
+    a2_1:"Exécution locale, sans dépendance à un cloud externe",a2_2:"Coordination entre outils et modèles d'IA locaux",a2_3:"Prise en charge de flux reproductibles",
+    a3_tag:"Module OCR",a3_d:"Un module pour CartaColibri qui traite les scans et ajoute des documents océrisés, généralement en PDF, directement dans la bibliothèque locale.",
+    a3_1:"Transforme les scans en PDF océrisés",a3_2:"Ajoute les documents à la bibliothèque CartaColibri",a3_3:"Prépare le texte pour la recherche et l'OpenData",
+    a4_tag:"Capture depuis le téléphone",a4_d:"Envoie automatiquement les photos prises avec Open Camera sur votre téléphone vers un dossier de votre ordinateur, prêtes à s'ouvrir dans LegatorOCR.",
+    a4_1:"Transfert par Wi-Fi (WebDAV), ADB ou dossier synchronisé",a4_2:"Aucun service cloud obligatoire",a4_3:"Du téléphone directement dans le flux LegatorOCR",
+    a5_tag:"Notes de réunion",a5_d:"Une application Android pour prendre des notes audio lors des réunions entre associés : le texte écrit reste la trace de la discussion.",
+    a5_1:"Notes classées « important », « de principe », « idée à tester »",a5_2:"Enregistrement et transcription de la discussion",a5_3:"Rapports exportés vers CartaColibri",
+    btn_site:"Site",st_wip:"en cours",
+    flow_h:"Le fonctionnement, de bout en bout",flow_p:"De la photo brute à un jeu de données ouvert, conservé en local.",step:"Étape",
+    f1_t:"Capture",f1_d:"PORUMBEL amène les photos du téléphone, ou vous scannez.",
+    f2_t:"OCR",f2_d:"LegatorOCR redresse les pages et produit un PDF interrogeable.",
+    f3_t:"IA locale",f3_d:"Colibri Companion exécute les modèles sur votre ordinateur.",
+    f4_t:"Bibliothèque",f4_d:"CartaColibri organise, recherche et relit.",
+    f5_t:"OpenData",f5_d:"Export en formats ouverts ; MindStorm ajoute les comptes rendus de réunion.",
+    adv_h:"Pourquoi du local plutôt que du cloud",adv_p:"Pourquoi une bibliothèque locale avec IA et module OCR convient mieux que les solutions cloud fermées.",
+    v1_t:"Confidentialité et souveraineté des données",v1_d:"Documents sensibles, archives et notes de travail restent en local, sans envoi à des API cloud tierces.",
+    v2_t:"PDF océrisés directement dans la bibliothèque",v2_d:"LegatorOCR relie l'OCR à CartaColibri et évite les étapes manuelles dispersées entre les outils.",
+    v3_t:"IA locale et outils modulaires",v3_d:"Colibri Companion associe l'IA locale à des outils dédiés, sans dépendre d'un seul fournisseur.",
+    v4_t:"Formats ouverts",v4_d:"Le contenu extrait peut être vérifié et transformé en données ouvertes propres et réutilisables.",
+    team_h:"Équipe et rôles",
+    team_p1:"Alex Chiuta — développement technique : CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL et MindStorm.",
+    team_p2:"Alexandru Dumbravă — audit de sécurité, de confidentialité et de qualité, scénarios de test, guides et documentation ouverts.",
+    foot:"Sans cookies, sans traçage."
+  };
+
+  L.it={
+    n_home:"Home",n_apps:"App",n_flow:"Flusso",n_adv:"Vantaggi",n_team:"Team",
+    badge:"Local-first • IA locale • PDF con OCR • OpenData",
+    h1:"CARTA-Colibri: la tua biblioteca locale con A.I. e strumenti",
+    lead:"Da una foto o una scansione a un documento con OCR, ricercabile e strutturato — sul tuo computer, senza inviare i documenti a cloud esterni.",
+    b1:"I tuoi documenti restano tuoi.",b2:"L'IA gira in locale.",b3:"I dati escono in formati aperti.",
+    cta1:"Scopri le app",cta2:"Come funziona",
+    p1_t:"Acquisisci",p1_d:"Fotografi o scansioni. PORUMBEL porta le foto dal telefono, LegatorOCR le trasforma in PDF con OCR.",
+    p2_t:"Comprendi",p2_d:"Colibri Companion esegue modelli IA locali e CartaColibri li mette al lavoro sulla tua biblioteca.",
+    p3_t:"Conserva",p3_d:"Revisioni, organizzi ed esporti in formati aperti (OpenData).",
+    apps_h:"Cinque app, un solo flusso",apps_p:"Ognuna ha un ruolo chiaro: i documenti diventano risorse locali ricercabili, strutturate e riutilizzabili.",
+    a1_tag:"Biblioteca e interfaccia",a1_d:"L'app e la biblioteca locale in cui i documenti — comprese le scansioni con OCR — vengono organizzati, consultati e rivisti, insieme a strumenti locali e IA.",
+    a1_1:"Organizzazione centralizzata nella biblioteca locale",a1_2:"Revisione e strutturazione del contenuto estratto",a1_3:"Esportazione in formati aperti (OpenData)",
+    a2_tag:"Orchestrazione local-first",a2_d:"L'architettura di base per eseguire e integrare strumenti e modelli IA sul tuo computer, mantenendo il controllo dei dati.",
+    a2_1:"Esecuzione locale, senza dipendere da un cloud esterno",a2_2:"Coordinamento tra strumenti e modelli IA locali",a2_3:"Supporto a flussi riproducibili",
+    a3_tag:"Componente OCR",a3_d:"Un componente per CartaColibri che elabora le scansioni e aggiunge documenti con OCR, di solito PDF, direttamente nella biblioteca locale.",
+    a3_1:"Trasforma le scansioni in PDF con OCR",a3_2:"Aggiunge i documenti alla biblioteca CartaColibri",a3_3:"Prepara il testo per ricerca e OpenData",
+    a4_tag:"Acquisizione dal telefono",a4_d:"Invia automaticamente le foto scattate con Open Camera sul telefono a una cartella del computer, pronte da aprire in LegatorOCR.",
+    a4_1:"Trasferimento via Wi-Fi (WebDAV), ADB o cartella sincronizzata",a4_2:"Nessun servizio cloud obbligatorio",a4_3:"Dal telefono direttamente nel flusso LegatorOCR",
+    a5_tag:"Appunti di riunione",a5_d:"Un'app Android per appunti audio nelle riunioni tra associati: il testo scritto resta la traccia della discussione.",
+    a5_1:"Appunti ordinati in «importante», «di principio», «idea da provare»",a5_2:"Registrazione e trascrizione della discussione",a5_3:"Report esportati in CartaColibri",
+    btn_site:"Sito",st_wip:"in lavorazione",
+    flow_h:"Come funziona, dall'inizio alla fine",flow_p:"Dalla foto grezza a un set di dati aperto, conservato in locale.",step:"Passo",
+    f1_t:"Acquisizione",f1_d:"PORUMBEL porta le foto dal telefono, oppure scansioni.",
+    f2_t:"OCR",f2_d:"LegatorOCR raddrizza le pagine e crea un PDF ricercabile.",
+    f3_t:"IA locale",f3_d:"Colibri Companion esegue i modelli sul tuo computer.",
+    f4_t:"Biblioteca",f4_d:"CartaColibri organizza, cerca e rivede.",
+    f5_t:"OpenData",f5_d:"Esportazione in formati aperti; MindStorm aggiunge i verbali delle riunioni.",
+    adv_h:"Perché locale e non cloud",adv_p:"Perché una biblioteca locale con IA e componente OCR è più adatta delle soluzioni cloud chiuse.",
+    v1_t:"Riservatezza e sovranità dei dati",v1_d:"Documenti sensibili, archivi e appunti di lavoro restano in locale, senza essere inviati ad API cloud di terzi.",
+    v2_t:"PDF con OCR direttamente nella biblioteca",v2_d:"LegatorOCR collega l'OCR a CartaColibri ed evita passaggi manuali sparsi tra gli strumenti.",
+    v3_t:"IA locale e strumenti modulari",v3_d:"Colibri Companion unisce IA locale e strumenti dedicati, senza vincolo a un solo fornitore.",
+    v4_t:"Formati aperti",v4_d:"Il contenuto estratto può essere verificato e trasformato in dati aperti, puliti e riutilizzabili.",
+    team_h:"Team e ruoli",
+    team_p1:"Alex Chiuta — sviluppo tecnico: CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL e MindStorm.",
+    team_p2:"Alexandru Dumbravă — audit di sicurezza, privacy e qualità, scenari di test, guide e documentazione aperta.",
+    foot:"Nessun cookie, nessun tracciamento."
+  };
+
+  L.es={
+    n_home:"Inicio",n_apps:"Apps",n_flow:"Flujo",n_adv:"Ventajas",n_team:"Equipo",
+    badge:"Local-first • IA local • PDF con OCR • OpenData",
+    h1:"CARTA-Colibri: tu biblioteca local con I.A. y herramientas",
+    lead:"De una foto o un escaneo a un documento con OCR, buscable y estructurado — en tu propio ordenador, sin enviar tus documentos a nubes externas.",
+    b1:"Tus documentos se quedan contigo.",b2:"La IA funciona en local.",b3:"Los datos salen en formatos abiertos.",
+    cta1:"Ver las aplicaciones",cta2:"Cómo funciona",
+    p1_t:"Captura",p1_d:"Fotografías o escaneas. PORUMBEL trae las fotos del teléfono y LegatorOCR las convierte en PDF con OCR.",
+    p2_t:"Comprende",p2_d:"Colibri Companion ejecuta modelos de IA locales y CartaColibri los pone a trabajar sobre tu biblioteca.",
+    p3_t:"Conserva",p3_d:"Revisas, organizas y exportas en formatos abiertos (OpenData).",
+    apps_h:"Cinco aplicaciones, un solo flujo",apps_p:"Cada una tiene un papel claro: los documentos se convierten en recursos locales buscables, estructurados y reutilizables.",
+    a1_tag:"Biblioteca e interfaz",a1_d:"La aplicación y la biblioteca local donde se organizan, consultan y revisan los documentos —incluidos los escaneos con OCR—, junto con herramientas locales e IA.",
+    a1_1:"Organización centralizada en la biblioteca local",a1_2:"Revisión y estructuración del contenido extraído",a1_3:"Exportación en formatos abiertos (OpenData)",
+    a2_tag:"Orquestación local-first",a2_d:"La arquitectura base para ejecutar e integrar herramientas y modelos de IA en tu ordenador, conservando el control de tus datos.",
+    a2_1:"Ejecución local, sin depender de una nube externa",a2_2:"Coordinación entre herramientas y modelos de IA locales",a2_3:"Compatible con flujos reproducibles",
+    a3_tag:"Complemento OCR",a3_d:"Un complemento de CartaColibri que procesa escaneos y añade documentos con OCR, normalmente PDF, directamente a la biblioteca local.",
+    a3_1:"Convierte los escaneos en PDF con OCR",a3_2:"Añade los documentos a la biblioteca CartaColibri",a3_3:"Prepara el texto para la búsqueda y el OpenData",
+    a4_tag:"Captura desde el teléfono",a4_d:"Envía automáticamente las fotos hechas con Open Camera en tu teléfono a una carpeta del ordenador, listas para abrir en LegatorOCR.",
+    a4_1:"Transferencia por Wi-Fi (WebDAV), ADB o carpeta sincronizada",a4_2:"Sin servicio en la nube obligatorio",a4_3:"Del teléfono directamente al flujo de LegatorOCR",
+    a5_tag:"Notas de reunión",a5_d:"Una app Android para tomar notas de audio en reuniones entre socios: el texto escrito sigue siendo el registro de la conversación.",
+    a5_1:"Notas ordenadas en «importante», «de principio», «idea de prueba»",a5_2:"Grabación y transcripción de la conversación",a5_3:"Informes exportados a CartaColibri",
+    btn_site:"Sitio",st_wip:"en desarrollo",
+    flow_h:"Cómo funciona, de principio a fin",flow_p:"De la foto en bruto a un conjunto de datos abierto, conservado en local.",step:"Paso",
+    f1_t:"Captura",f1_d:"PORUMBEL trae las fotos del teléfono, o escaneas.",
+    f2_t:"OCR",f2_d:"LegatorOCR endereza las páginas y crea un PDF buscable.",
+    f3_t:"IA local",f3_d:"Colibri Companion ejecuta los modelos en tu ordenador.",
+    f4_t:"Biblioteca",f4_d:"CartaColibri organiza, busca y revisa.",
+    f5_t:"OpenData",f5_d:"Exportación en formatos abiertos; MindStorm añade las actas de las reuniones.",
+    adv_h:"Por qué local y no en la nube",adv_p:"Por qué una biblioteca local con IA y complemento OCR encaja mejor que las soluciones cerradas en la nube.",
+    v1_t:"Privacidad y soberanía de los datos",v1_d:"Los documentos sensibles, archivos y notas de trabajo se quedan en local, sin enviarse a API en la nube de terceros.",
+    v2_t:"PDF con OCR directamente en la biblioteca",v2_d:"LegatorOCR conecta el OCR con CartaColibri y evita pasos manuales dispersos entre herramientas.",
+    v3_t:"IA local y herramientas modulares",v3_d:"Colibri Companion combina la IA local con herramientas dedicadas, sin quedar atado a un único proveedor.",
+    v4_t:"Formatos abiertos",v4_d:"El contenido extraído se puede verificar y convertir en datos abiertos, limpios y reutilizables.",
+    team_h:"Equipo y funciones",
+    team_p1:"Alex Chiuta — desarrollo técnico: CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL y MindStorm.",
+    team_p2:"Alexandru Dumbravă — auditoría de seguridad, privacidad y calidad, escenarios de prueba, guías y documentación abierta.",
+    foot:"Sin cookies, sin rastreo."
+  };
+
+  L.pt={
+    n_home:"Início",n_apps:"Apps",n_flow:"Fluxo",n_adv:"Vantagens",n_team:"Equipa",
+    badge:"Local-first • IA local • PDF com OCR • OpenData",
+    h1:"CARTA-Colibri: a tua biblioteca local com I.A. e ferramentas",
+    lead:"De uma fotografia ou digitalização a um documento com OCR, pesquisável e estruturado — no teu computador, sem enviar os documentos para clouds externas.",
+    b1:"Os teus documentos ficam contigo.",b2:"A IA corre localmente.",b3:"Os dados saem em formatos abertos.",
+    cta1:"Ver as aplicações",cta2:"Como funciona",
+    p1_t:"Captura",p1_d:"Fotografas ou digitalizas. O PORUMBEL traz as fotografias do telemóvel e o LegatorOCR transforma-as em PDF com OCR.",
+    p2_t:"Compreende",p2_d:"O Colibri Companion executa modelos de IA locais e o CartaColibri põe-nos a trabalhar sobre a tua biblioteca.",
+    p3_t:"Guarda",p3_d:"Revês, organizas e exportas em formatos abertos (OpenData).",
+    apps_h:"Cinco aplicações, um só fluxo",apps_p:"Cada uma tem um papel claro: os documentos tornam-se recursos locais pesquisáveis, estruturados e reutilizáveis.",
+    a1_tag:"Biblioteca e interface",a1_d:"A aplicação e a biblioteca local onde os documentos — incluindo as digitalizações com OCR — são organizados, consultados e revistos, com ferramentas locais e IA.",
+    a1_1:"Organização centralizada na biblioteca local",a1_2:"Revisão e estruturação do conteúdo extraído",a1_3:"Exportação em formatos abertos (OpenData)",
+    a2_tag:"Orquestração local-first",a2_d:"A arquitetura de base para executar e integrar ferramentas e modelos de IA no teu computador, mantendo o controlo dos dados.",
+    a2_1:"Execução local, sem dependência de cloud externa",a2_2:"Coordenação entre ferramentas e modelos de IA locais",a2_3:"Suporte para fluxos reprodutíveis",
+    a3_tag:"Extensão OCR",a3_d:"Uma extensão do CartaColibri que processa digitalizações e adiciona documentos com OCR, normalmente PDF, diretamente à biblioteca local.",
+    a3_1:"Transforma digitalizações em PDF com OCR",a3_2:"Adiciona os documentos à biblioteca CartaColibri",a3_3:"Prepara o texto para pesquisa e OpenData",
+    a4_tag:"Captura a partir do telemóvel",a4_d:"Envia automaticamente as fotografias tiradas com o Open Camera no telemóvel para uma pasta do computador, prontas a abrir no LegatorOCR.",
+    a4_1:"Transferência por Wi-Fi (WebDAV), ADB ou pasta sincronizada",a4_2:"Sem serviço cloud obrigatório",a4_3:"Do telemóvel diretamente para o fluxo do LegatorOCR",
+    a5_tag:"Notas de reunião",a5_d:"Uma app Android para notas de áudio em reuniões entre associados: o texto escrito continua a ser o registo da conversa.",
+    a5_1:"Notas ordenadas em «importante», «de princípio», «ideia de teste»",a5_2:"Gravação e transcrição da conversa",a5_3:"Relatórios exportados para o CartaColibri",
+    btn_site:"Site",st_wip:"em desenvolvimento",
+    flow_h:"Como funciona, de ponta a ponta",flow_p:"Da fotografia em bruto a um conjunto de dados aberto, guardado localmente.",step:"Passo",
+    f1_t:"Captura",f1_d:"O PORUMBEL traz as fotografias do telemóvel, ou digitalizas.",
+    f2_t:"OCR",f2_d:"O LegatorOCR endireita as páginas e cria um PDF pesquisável.",
+    f3_t:"IA local",f3_d:"O Colibri Companion executa os modelos no teu computador.",
+    f4_t:"Biblioteca",f4_d:"O CartaColibri organiza, pesquisa e revê.",
+    f5_t:"OpenData",f5_d:"Exportação em formatos abertos; o MindStorm acrescenta as atas das reuniões.",
+    adv_h:"Porquê local e não cloud",adv_p:"Porque é que uma biblioteca local com IA e extensão OCR serve melhor do que as soluções cloud fechadas.",
+    v1_t:"Privacidade e soberania dos dados",v1_d:"Documentos sensíveis, arquivos e notas de trabalho ficam locais, sem serem enviados para APIs cloud de terceiros.",
+    v2_t:"PDF com OCR diretamente na biblioteca",v2_d:"O LegatorOCR liga o OCR ao CartaColibri e evita passos manuais espalhados por várias ferramentas.",
+    v3_t:"IA local e ferramentas modulares",v3_d:"O Colibri Companion combina IA local com ferramentas dedicadas, sem ficar preso a um único fornecedor.",
+    v4_t:"Formatos abertos",v4_d:"O conteúdo extraído pode ser verificado e transformado em dados abertos, limpos e reutilizáveis.",
+    team_h:"Equipa e funções",
+    team_p1:"Alex Chiuta — desenvolvimento técnico: CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL e MindStorm.",
+    team_p2:"Alexandru Dumbravă — auditoria de segurança, privacidade e qualidade, cenários de teste, guias e documentação aberta.",
+    foot:"Sem cookies, sem rastreamento."
+  };
+
+  L.de={
+    n_home:"Start",n_apps:"Apps",n_flow:"Ablauf",n_adv:"Vorteile",n_team:"Team",
+    badge:"Local-first • Lokale KI • OCR-PDF • OpenData",
+    h1:"CARTA-Colibri: deine lokale Bibliothek mit K.I. und Werkzeugen",
+    lead:"Vom Foto oder Scan zum OCR-erkannten, durchsuchbaren und strukturierten Dokument — auf deinem eigenen Rechner, ohne Dokumente an externe Clouds zu schicken.",
+    b1:"Deine Dokumente bleiben bei dir.",b2:"Die KI läuft lokal.",b3:"Daten verlassen das System in offenen Formaten.",
+    cta1:"Apps ansehen",cta2:"So funktioniert es",
+    p1_t:"Erfassen",p1_d:"Du fotografierst oder scannst. PORUMBEL holt die Fotos vom Handy, LegatorOCR macht daraus OCR-PDFs.",
+    p2_t:"Verstehen",p2_d:"Colibri Companion führt lokale KI-Modelle aus, CartaColibri setzt sie auf deine Bibliothek an.",
+    p3_t:"Bewahren",p3_d:"Du prüfst, ordnest und exportierst in offenen Formaten (OpenData).",
+    apps_h:"Fünf Apps, ein Ablauf",apps_p:"Jede hat eine klare Rolle: Dokumente werden zu durchsuchbaren, strukturierten, wiederverwendbaren lokalen Ressourcen.",
+    a1_tag:"Bibliothek und Oberfläche",a1_d:"Die App und lokale Bibliothek, in der Dokumente — auch OCR-Scans — geordnet, durchsucht und geprüft werden, samt lokalen Werkzeugen und KI.",
+    a1_1:"Zentrale Ordnung in der lokalen Bibliothek",a1_2:"Prüfung und Strukturierung der extrahierten Inhalte",a1_3:"Export in offenen Formaten (OpenData)",
+    a2_tag:"Local-first-Orchestrierung",a2_d:"Die Grundarchitektur, um Werkzeuge und KI-Modelle lokal auf deinem Rechner auszuführen und zu verbinden — mit voller Kontrolle über deine Daten.",
+    a2_1:"Lokale Ausführung, ohne externe Cloud",a2_2:"Abstimmung zwischen lokalen Werkzeugen und KI-Modellen",a2_3:"Unterstützung reproduzierbarer Abläufe",
+    a3_tag:"OCR-Erweiterung",a3_d:"Eine Erweiterung für CartaColibri, die Scans verarbeitet und OCR-Dokumente, meist PDF, direkt in die lokale Bibliothek legt.",
+    a3_1:"Macht aus Scans OCR-PDFs",a3_2:"Legt die Dokumente in der CartaColibri-Bibliothek ab",a3_3:"Bereitet den Text für Suche und OpenData vor",
+    a4_tag:"Erfassung vom Handy",a4_d:"Schickt mit Open Camera aufgenommene Fotos automatisch in einen Ordner auf deinem Rechner, bereit zum Öffnen in LegatorOCR.",
+    a4_1:"Übertragung per WLAN (WebDAV), ADB oder synchronisiertem Ordner",a4_2:"Kein Cloud-Dienst erforderlich",a4_3:"Vom Handy direkt in den LegatorOCR-Ablauf",
+    a5_tag:"Sitzungsnotizen",a5_d:"Eine Android-App für Audionotizen bei Sitzungen zwischen Gesellschaftern: Der geschriebene Text bleibt das Protokoll der Besprechung.",
+    a5_1:"Notizen sortiert nach „wichtig“, „grundsätzlich“, „Testidee“",a5_2:"Aufnahme und Transkription der Besprechung",a5_3:"Berichte als Export nach CartaColibri",
+    btn_site:"Website",st_wip:"in Arbeit",
+    flow_h:"So funktioniert es, von Anfang bis Ende",flow_p:"Vom rohen Foto zu einem offenen Datensatz, lokal gespeichert.",step:"Schritt",
+    f1_t:"Erfassen",f1_d:"PORUMBEL holt die Fotos vom Handy, oder du scannst.",
+    f2_t:"OCR",f2_d:"LegatorOCR richtet die Seiten aus und erzeugt ein durchsuchbares PDF.",
+    f3_t:"Lokale KI",f3_d:"Colibri Companion führt die Modelle auf deinem Rechner aus.",
+    f4_t:"Bibliothek",f4_d:"CartaColibri ordnet, durchsucht und prüft.",
+    f5_t:"OpenData",f5_d:"Export in offenen Formaten; MindStorm liefert die Sitzungsberichte dazu.",
+    adv_h:"Warum lokal statt Cloud",adv_p:"Warum eine lokale Bibliothek mit KI und OCR-Erweiterung besser passt als geschlossene Cloud-Lösungen.",
+    v1_t:"Datenschutz und Datensouveränität",v1_d:"Sensible Dokumente, Archive und Arbeitsnotizen bleiben lokal und gehen nicht an Cloud-APIs Dritter.",
+    v2_t:"OCR-PDFs direkt in der Bibliothek",v2_d:"LegatorOCR verbindet die OCR mit CartaColibri und erspart verstreute manuelle Schritte zwischen Werkzeugen.",
+    v3_t:"Lokale KI und modulare Werkzeuge",v3_d:"Colibri Companion verbindet lokale KI mit spezialisierten Werkzeugen, ohne Bindung an einen einzigen Anbieter.",
+    v4_t:"Offene Formate",v4_d:"Extrahierte Inhalte lassen sich prüfen und in saubere, wiederverwendbare offene Daten verwandeln.",
+    team_h:"Team und Rollen",
+    team_p1:"Alex Chiuta — technische Entwicklung: CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL und MindStorm.",
+    team_p2:"Alexandru Dumbravă — Audit zu Sicherheit, Datenschutz und Qualität, Testszenarien, offene Anleitungen und Dokumentation.",
+    foot:"Keine Cookies, kein Tracking."
+  };
+
+  L.hu={
+    n_home:"Kezdőlap",n_apps:"Alkalmazások",n_flow:"Folyamat",n_adv:"Előnyök",n_team:"Csapat",
+    badge:"Local-first • Helyi MI • OCR-es PDF • OpenData",
+    h1:"CARTA-Colibri: a helyi könyvtárad M.I.-vel és eszközökkel",
+    lead:"Egy fényképtől vagy szkenneléstől az OCR-rel feldolgozott, kereshető, strukturált dokumentumig — a saját számítógépeden, anélkül, hogy a dokumentumaidat külső felhőbe küldenéd.",
+    b1:"A dokumentumaid nálad maradnak.",b2:"Az MI helyben fut.",b3:"Az adatok nyílt formátumban távoznak.",
+    cta1:"Alkalmazások megtekintése",cta2:"Hogyan működik",
+    p1_t:"Rögzítés",p1_d:"Lefényképezed vagy beszkenneled. A PORUMBEL áthozza a telefon fotóit, a LegatorOCR OCR-es PDF-fé alakítja őket.",
+    p2_t:"Megértés",p2_d:"A Colibri Companion helyi MI-modelleket futtat, a CartaColibri pedig a könyvtáradon dolgoztatja őket.",
+    p3_t:"Megőrzés",p3_d:"Átnézed, rendszerezed, és nyílt formátumokban exportálod (OpenData).",
+    apps_h:"Öt alkalmazás, egyetlen folyamat",apps_p:"Mindegyiknek világos szerepe van: a dokumentumokból kereshető, strukturált, újrahasznosítható helyi erőforrások lesznek.",
+    a1_tag:"Könyvtár és felület",a1_d:"Az alkalmazás és a helyi könyvtár, ahol a dokumentumokat — az OCR-es szkenneléseket is — rendszerezed, kezeled és átnézed, helyi eszközökkel és MI-vel.",
+    a1_1:"Központi rendszerezés a helyi könyvtárban",a1_2:"A kinyert tartalom átnézése és strukturálása",a1_3:"Exportálás nyílt formátumokban (OpenData)",
+    a2_tag:"Local-first vezénylés",a2_d:"Az alaparchitektúra eszközök és MI-modellek helyi futtatásához és összekapcsolásához a saját számítógépeden, az adataid feletti kontrollal.",
+    a2_1:"Helyi futtatás, külső felhő nélkül",a2_2:"Helyi eszközök és MI-modellek összehangolása",a2_3:"Reprodukálható munkafolyamatok támogatása",
+    a3_tag:"OCR-bővítmény",a3_d:"A CartaColibri bővítménye, amely feldolgozza a szkenneléseket, és az OCR-es dokumentumokat — általában PDF-et — közvetlenül a helyi könyvtárba teszi.",
+    a3_1:"A szkenneléseket OCR-es PDF-fé alakítja",a3_2:"A dokumentumokat a CartaColibri könyvtárba helyezi",a3_3:"Előkészíti a szöveget a kereséshez és az OpenData-hoz",
+    a4_tag:"Rögzítés telefonról",a4_d:"Az Open Camerával készült fotókat automatikusan a számítógéped egy mappájába küldi, készen a LegatorOCR-ben való megnyitásra.",
+    a4_1:"Átvitel Wi-Fi-n (WebDAV), ADB-n vagy szinkronizált mappán át",a4_2:"Nincs kötelező felhőszolgáltatás",a4_3:"A telefonról közvetlenül a LegatorOCR folyamatába",
+    a5_tag:"Értekezlet-jegyzetek",a5_d:"Android-alkalmazás hangjegyzetekhez társak közötti értekezleteken: az írott szöveg marad a megbeszélés jegyzőkönyve.",
+    a5_1:"A jegyzetek besorolása: „fontos”, „elvi”, „kipróbálandó ötlet”",a5_2:"A megbeszélés rögzítése és átírása",a5_3:"Jelentések exportálása a CartaColibribe",
+    btn_site:"Weboldal",st_wip:"fejlesztés alatt",
+    flow_h:"Hogyan működik, elejétől a végéig",flow_p:"A nyers fotótól a nyílt adathalmazig, helyben tárolva.",step:"Lépés",
+    f1_t:"Rögzítés",f1_d:"A PORUMBEL áthozza a telefon fotóit, vagy te szkennelsz.",
+    f2_t:"OCR",f2_d:"A LegatorOCR kiegyenesíti az oldalakat, és kereshető PDF-et készít.",
+    f3_t:"Helyi MI",f3_d:"A Colibri Companion a számítógépeden futtatja a modelleket.",
+    f4_t:"Könyvtár",f4_d:"A CartaColibri rendszerez, keres és átnéz.",
+    f5_t:"OpenData",f5_d:"Exportálás nyílt formátumokban; a MindStorm az értekezletek jelentéseit adja hozzá.",
+    adv_h:"Miért helyben, és nem felhőben",adv_p:"Miért jobb egy helyi, MI-s és OCR-bővítményes könyvtár, mint a zárt felhős megoldások.",
+    v1_t:"Adatvédelem és adatszuverenitás",v1_d:"Az érzékeny dokumentumok, archívumok és munkajegyzetek helyben maradnak, harmadik felek felhős API-jaihoz nem kerülnek.",
+    v2_t:"OCR-es PDF közvetlenül a könyvtárban",v2_d:"A LegatorOCR összeköti az OCR-t a CartaColibrivel, és megspórolja az eszközök közt szétszórt kézi lépéseket.",
+    v3_t:"Helyi MI és moduláris eszközök",v3_d:"A Colibri Companion a helyi MI-t célzott eszközökkel ötvözi, egyetlen szolgáltatóhoz sem kötve.",
+    v4_t:"Nyílt formátumok",v4_d:"A kinyert tartalom ellenőrizhető, és tiszta, újrahasznosítható nyílt adattá alakítható.",
+    team_h:"Csapat és szerepek",
+    team_p1:"Alex Chiuta — műszaki fejlesztés: CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL és MindStorm.",
+    team_p2:"Alexandru Dumbravă — biztonsági, adatvédelmi és minőségi audit, tesztforgatókönyvek, nyílt útmutatók és dokumentáció.",
+    foot:"Nincsenek sütik, nincs követés."
+  };
+
+  var NAMES=[["ro","Română"],["en","English"],["fr","Français"],["it","Italiano"],["es","Español"],["pt","Português"],["de","Deutsch"],["hu","Magyar"]];
+  var list=document.getElementById('langlist'),box=document.getElementById('lang'),btn=box.querySelector('button'),code=document.getElementById('langcode');
+  NAMES.forEach(function(n){
+    var li=document.createElement('li'),b=document.createElement('button');
+    b.type='button';b.textContent=n[1];b.setAttribute('data-l',n[0]);
+    b.addEventListener('click',function(){set(n[0]);close();});
+    li.appendChild(b);list.appendChild(li);
+  });
+  function close(){box.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  btn.addEventListener('click',function(e){e.stopPropagation();var o=box.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
+  document.addEventListener('click',function(e){if(!box.contains(e.target))close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+
+  function set(lang){
+    if(!L[lang])lang='ro';
+    els.forEach(function(e){var v=L[lang][e.getAttribute('data-i')];if(v!=null)e.textContent=v;});
+    document.documentElement.lang=lang;
+    code.textContent=lang.toUpperCase();
+    [].forEach.call(list.querySelectorAll('button'),function(b){b.setAttribute('aria-current',b.getAttribute('data-l')===lang?'true':'false');});
+    try{var u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u.toString());}catch(x){}
+  }
+  var q=null;try{q=new URL(location.href).searchParams.get('lang');}catch(x){}
+  var nav=(navigator.language||'ro').slice(0,2).toLowerCase();
+  set(L[q]?q:(L[nav]?nav:'ro'));
+
+  var burger=document.getElementById('burger'),menu=document.getElementById('nav');
+  burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false');});
+  [].forEach.call(menu.querySelectorAll('a'),function(a){a.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+
+  if('IntersectionObserver' in window){
+    var links={};[].forEach.call(menu.querySelectorAll('a'),function(a){links[a.getAttribute('href').slice(1)]=a;});
+    var io=new IntersectionObserver(function(en){
+      en.forEach(function(x){if(x.isIntersecting){[].forEach.call(menu.querySelectorAll('a'),function(a){a.classList.remove('on');});if(links[x.target.id])links[x.target.id].classList.add('on');}});
+    },{rootMargin:'-35% 0px -55% 0px'});
+    Object.keys(links).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s);});
+  }
+})();
+</script>
 </body>
 </html>
