@@ -117,7 +117,8 @@ footer a{color:#fff}
 .foot small{display:block;margin-top:6px;opacity:.9}
 
 
-.lang ul{columns:3;column-gap:4px;min-width:480px}
+.lang ul{columns:3;column-gap:4px;width:max-content;min-width:480px;max-width:calc(100vw - 24px)}
+.lang li button{padding:6px 10px;white-space:nowrap}
 .lang li{break-inside:avoid}
 @media (max-width:520px){.lang{position:static}.lang ul{columns:2;position:fixed;left:12px;right:12px;top:68px;min-width:0}[dir=rtl] .lang ul{left:12px!important;right:12px!important}.lang li a,.lang li button{padding:7px 10px;font-size:.9rem}}
 [dir=rtl] .brand{margin-right:0;margin-left:auto}
