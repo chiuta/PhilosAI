@@ -6,13 +6,14 @@ Da una foto o una scansione a un documento con OCR, ricercabile e strutturato �
 
 **https://philosai.net**
 
-## Cinque app, un solo flusso
+## Sei applicazioni, un solo flusso
 
 - **CartaColibri** — Biblioteca e interfaccia. [Sito](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Release](https://github.com/chiuta/CartaColibri/releases) · Licenza: MIT
 - **Colibri Companion** — Orchestrazione local-first. [Sito](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Release](https://github.com/chiuta/colibri-companion/releases) · Licenza: Apache-2.0
 - **LegatorOCR** — Componente OCR. [Sito](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Release](https://github.com/chiuta/LegatorOCR/releases) · Licenza: MIT
 - **PORUMBEL** — Acquisizione dal telefono. [Sito](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Release](https://github.com/chiuta/PORUMBEL/releases) · Licenza: MIT
 - **MindStorm** — Appunti di riunione. [Sito](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Release](https://github.com/chiuta/MindStorm/releases) · Licenza: MIT
+- **TEZAUR** — Assistente di ricerca. [Sito](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Release](https://github.com/chiuta/TEZAUR/releases) · Licenza: MIT
 
 ## Download, varianti e licenze
 

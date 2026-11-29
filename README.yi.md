@@ -6,13 +6,14 @@
 
 **https://philosai.net**
 
-## פֿינף אַפּליקאַציעס, אײן פּראָצעס
+## זעקס אַפּליקאַציעס, איין פּראָצעס
 
 - **CartaColibri** — ביבליאָטעק און אינטערפֿײַס. [זײַטל](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [אַרױסגאַבעס](https://github.com/chiuta/CartaColibri/releases) · ליצענץ: MIT
 - **Colibri Companion** — Local-first אָרקעסטרירונג. [זײַטל](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [אַרױסגאַבעס](https://github.com/chiuta/colibri-companion/releases) · ליצענץ: Apache-2.0
 - **LegatorOCR** — OCR צוגאַב. [זײַטל](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [אַרױסגאַבעס](https://github.com/chiuta/LegatorOCR/releases) · ליצענץ: MIT
 - **PORUMBEL** — כאַפּן פֿון טעלעפֿאָן. [זײַטל](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [אַרױסגאַבעס](https://github.com/chiuta/PORUMBEL/releases) · ליצענץ: MIT
 - **MindStorm** — זיצונג-נאָטיצן. [זײַטל](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [אַרױסגאַבעס](https://github.com/chiuta/MindStorm/releases) · ליצענץ: MIT
+- **TEZAUR** — פֿאָרשונג-העלפֿער. [זײַטל](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [אַרױסגאַבעס](https://github.com/chiuta/TEZAUR/releases) · ליצענץ: MIT
 
 ## אַראָפּלאָדנס, װערסיעס און ליצענזן
 

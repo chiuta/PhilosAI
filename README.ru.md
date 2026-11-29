@@ -6,13 +6,14 @@
 
 **https://philosai.net**
 
-## Пять приложений, один процесс
+## Шесть приложений, один процесс
 
 - **CartaColibri** — Библиотека и интерфейс. [Сайт](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Релизы](https://github.com/chiuta/CartaColibri/releases) · Лицензия: MIT
 - **Colibri Companion** — Local-first оркестрация. [Сайт](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Релизы](https://github.com/chiuta/colibri-companion/releases) · Лицензия: Apache-2.0
 - **LegatorOCR** — Модуль OCR. [Сайт](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Релизы](https://github.com/chiuta/LegatorOCR/releases) · Лицензия: MIT
 - **PORUMBEL** — Захват с телефона. [Сайт](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Релизы](https://github.com/chiuta/PORUMBEL/releases) · Лицензия: MIT
 - **MindStorm** — Заметки встреч. [Сайт](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Релизы](https://github.com/chiuta/MindStorm/releases) · Лицензия: MIT
+- **TEZAUR** — Исследовательский ассистент. [Сайт](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Релизы](https://github.com/chiuta/TEZAUR/releases) · Лицензия: MIT
 
 ## Загрузки, варианты и лицензии
 

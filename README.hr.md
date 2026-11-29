@@ -6,13 +6,14 @@ Od fotografije ili skena do dokumenta s prepoznatim tekstom, pretraživog i stru
 
 **https://philosai.net**
 
-## Pet aplikacija, jedan tijek
+## Šest aplikacija, jedan tok
 
 - **CartaColibri** — Knjižnica i sučelje. [Stranica](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Izdanja](https://github.com/chiuta/CartaColibri/releases) · Licencija: MIT
 - **Colibri Companion** — Local-first orkestracija. [Stranica](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Izdanja](https://github.com/chiuta/colibri-companion/releases) · Licencija: Apache-2.0
 - **LegatorOCR** — OCR dodatak. [Stranica](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Izdanja](https://github.com/chiuta/LegatorOCR/releases) · Licencija: MIT
 - **PORUMBEL** — Snimanje s telefona. [Stranica](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Izdanja](https://github.com/chiuta/PORUMBEL/releases) · Licencija: MIT
 - **MindStorm** — Bilješke sa sastanaka. [Stranica](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Izdanja](https://github.com/chiuta/MindStorm/releases) · Licencija: MIT
+- **TEZAUR** — Istraživački asistent. [Stranica](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Izdanja](https://github.com/chiuta/TEZAUR/releases) · Licencija: MIT
 
 ## Preuzimanja, varijante i licencije
 

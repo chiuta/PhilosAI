@@ -6,13 +6,14 @@ Egy fényképtől vagy szkenneléstől az OCR-rel feldolgozott, kereshető, stru
 
 **https://philosai.net**
 
-## Öt alkalmazás, egyetlen folyamat
+## Hat alkalmazás, egyetlen munkafolyamat
 
 - **CartaColibri** — Könyvtár és felület. [Weboldal](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Kiadások](https://github.com/chiuta/CartaColibri/releases) · Licenc: MIT
 - **Colibri Companion** — Local-first vezénylés. [Weboldal](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Kiadások](https://github.com/chiuta/colibri-companion/releases) · Licenc: Apache-2.0
 - **LegatorOCR** — OCR-bővítmény. [Weboldal](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Kiadások](https://github.com/chiuta/LegatorOCR/releases) · Licenc: MIT
 - **PORUMBEL** — Rögzítés telefonról. [Weboldal](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Kiadások](https://github.com/chiuta/PORUMBEL/releases) · Licenc: MIT
 - **MindStorm** — Értekezlet-jegyzetek. [Weboldal](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Kiadások](https://github.com/chiuta/MindStorm/releases) · Licenc: MIT
+- **TEZAUR** — Kutatási asszisztens. [Weboldal](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Kiadások](https://github.com/chiuta/TEZAUR/releases) · Licenc: MIT
 
 ## Letöltések, változatok és licencek
 

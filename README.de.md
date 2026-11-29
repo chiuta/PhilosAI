@@ -6,13 +6,14 @@ Vom Foto oder Scan zum OCR-erkannten, durchsuchbaren und strukturierten Dokument
 
 **https://philosai.net**
 
-## Fünf Apps, ein Ablauf
+## Sechs Apps, ein Arbeitsablauf
 
 - **CartaColibri** — Bibliothek und Oberfläche. [Website](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Releases](https://github.com/chiuta/CartaColibri/releases) · Lizenz: MIT
 - **Colibri Companion** — Local-first-Orchestrierung. [Website](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Releases](https://github.com/chiuta/colibri-companion/releases) · Lizenz: Apache-2.0
 - **LegatorOCR** — OCR-Erweiterung. [Website](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Releases](https://github.com/chiuta/LegatorOCR/releases) · Lizenz: MIT
 - **PORUMBEL** — Erfassung vom Handy. [Website](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Releases](https://github.com/chiuta/PORUMBEL/releases) · Lizenz: MIT
 - **MindStorm** — Sitzungsnotizen. [Website](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Releases](https://github.com/chiuta/MindStorm/releases) · Lizenz: MIT
+- **TEZAUR** — Recherche-Assistent. [Website](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Releases](https://github.com/chiuta/TEZAUR/releases) · Lizenz: MIT
 
 ## Downloads, Varianten und Lizenzen
 

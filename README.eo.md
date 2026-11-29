@@ -6,13 +6,14 @@ De foto aŭ skanaĵo al dokumento kun rekonita teksto, serĉebla kaj strukturita
 
 **https://philosai.net**
 
-## Kvin aplikaĵoj, unu fluo
+## Ses aplikaĵoj, unu fluo
 
 - **CartaColibri** — Biblioteko kaj interfaco. [Retejo](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Eldonoj](https://github.com/chiuta/CartaColibri/releases) · Licenco: MIT
 - **Colibri Companion** — Local-first orkestrado. [Retejo](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Eldonoj](https://github.com/chiuta/colibri-companion/releases) · Licenco: Apache-2.0
 - **LegatorOCR** — OCR-aldonaĵo. [Retejo](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Eldonoj](https://github.com/chiuta/LegatorOCR/releases) · Licenco: MIT
 - **PORUMBEL** — Kapto de la telefono. [Retejo](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Eldonoj](https://github.com/chiuta/PORUMBEL/releases) · Licenco: MIT
 - **MindStorm** — Kunvenaj notoj. [Retejo](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Eldonoj](https://github.com/chiuta/MindStorm/releases) · Licenco: MIT
+- **TEZAUR** — Esplora asistanto. [Retejo](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Eldonoj](https://github.com/chiuta/TEZAUR/releases) · Licenco: MIT
 
 ## Elŝutoj, variantoj kaj licencoj
 

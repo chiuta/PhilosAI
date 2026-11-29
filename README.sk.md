@@ -6,13 +6,14 @@ Od fotografie alebo skenu k dokumentu s rozpoznaným textom, prehľadávateľné
 
 **https://philosai.net**
 
-## Päť aplikácií, jeden postup
+## Šesť aplikácií, jeden tok
 
 - **CartaColibri** — Knižnica a rozhranie. [Web](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Vydania](https://github.com/chiuta/CartaColibri/releases) · Licencia: MIT
 - **Colibri Companion** — Orchestrácia local-first. [Web](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Vydania](https://github.com/chiuta/colibri-companion/releases) · Licencia: Apache-2.0
 - **LegatorOCR** — Doplnok OCR. [Web](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Vydania](https://github.com/chiuta/LegatorOCR/releases) · Licencia: MIT
 - **PORUMBEL** — Zachytenie z telefónu. [Web](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Vydania](https://github.com/chiuta/PORUMBEL/releases) · Licencia: MIT
 - **MindStorm** — Zápisky zo stretnutí. [Web](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Vydania](https://github.com/chiuta/MindStorm/releases) · Licencia: MIT
+- **TEZAUR** — Výskumný asistent. [Web](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Vydania](https://github.com/chiuta/TEZAUR/releases) · Licencia: MIT
 
 ## Sťahovanie, varianty a licencie
 

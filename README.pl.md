@@ -6,13 +6,14 @@ Od zdjęcia lub skanu do dokumentu z rozpoznanym tekstem, przeszukiwalnego i upo
 
 **https://philosai.net**
 
-## Pięć aplikacji, jeden przepływ
+## Sześć aplikacji, jeden przepływ
 
 - **CartaColibri** — Biblioteka i interfejs. [Strona](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Wydania](https://github.com/chiuta/CartaColibri/releases) · Licencja: MIT
 - **Colibri Companion** — Orkiestracja local-first. [Strona](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Wydania](https://github.com/chiuta/colibri-companion/releases) · Licencja: Apache-2.0
 - **LegatorOCR** — Dodatek OCR. [Strona](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Wydania](https://github.com/chiuta/LegatorOCR/releases) · Licencja: MIT
 - **PORUMBEL** — Przechwytywanie z telefonu. [Strona](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Wydania](https://github.com/chiuta/PORUMBEL/releases) · Licencja: MIT
 - **MindStorm** — Notatki ze spotkań. [Strona](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Wydania](https://github.com/chiuta/MindStorm/releases) · Licencja: MIT
+- **TEZAUR** — Asystent badawczy. [Strona](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Wydania](https://github.com/chiuta/TEZAUR/releases) · Licencja: MIT
 
 ## Pobieranie, warianty i licencje
 

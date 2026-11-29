@@ -6,13 +6,14 @@
 
 **https://philosai.net**
 
-## Πέντε εφαρμογές, μία ροή
+## Έξι εφαρμογές, μία ροή
 
 - **CartaColibri** — Βιβλιοθήκη και διεπαφή. [Ιστότοπος](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Εκδόσεις](https://github.com/chiuta/CartaColibri/releases) · Άδεια: MIT
 - **Colibri Companion** — Ενορχήστρωση local-first. [Ιστότοπος](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Εκδόσεις](https://github.com/chiuta/colibri-companion/releases) · Άδεια: Apache-2.0
 - **LegatorOCR** — Πρόσθετο OCR. [Ιστότοπος](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Εκδόσεις](https://github.com/chiuta/LegatorOCR/releases) · Άδεια: MIT
 - **PORUMBEL** — Καταγραφή από το τηλέφωνο. [Ιστότοπος](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Εκδόσεις](https://github.com/chiuta/PORUMBEL/releases) · Άδεια: MIT
 - **MindStorm** — Σημειώσεις συσκέψεων. [Ιστότοπος](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Εκδόσεις](https://github.com/chiuta/MindStorm/releases) · Άδεια: MIT
+- **TEZAUR** — Βοηθός έρευνας. [Ιστότοπος](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Εκδόσεις](https://github.com/chiuta/TEZAUR/releases) · Άδεια: MIT
 
 ## Λήψεις, παραλλαγές και άδειες
 

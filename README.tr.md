@@ -6,13 +6,14 @@ Bir fotoğraftan ya da taramadan, metni tanınmış, aranabilir ve yapılandır�
 
 **https://philosai.net**
 
-## Beş uygulama, tek akış
+## Altı uygulama, tek akış
 
 - **CartaColibri** — Kütüphane ve arayüz. [Site](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Sürümler](https://github.com/chiuta/CartaColibri/releases) · Lisans: MIT
 - **Colibri Companion** — Local-first düzenleme. [Site](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Sürümler](https://github.com/chiuta/colibri-companion/releases) · Lisans: Apache-2.0
 - **LegatorOCR** — OCR eklentisi. [Site](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Sürümler](https://github.com/chiuta/LegatorOCR/releases) · Lisans: MIT
 - **PORUMBEL** — Telefondan yakalama. [Site](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Sürümler](https://github.com/chiuta/PORUMBEL/releases) · Lisans: MIT
 - **MindStorm** — Toplantı notları. [Site](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Sürümler](https://github.com/chiuta/MindStorm/releases) · Lisans: MIT
+- **TEZAUR** — Araştırma asistanı. [Site](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Sürümler](https://github.com/chiuta/TEZAUR/releases) · Lisans: MIT
 
 ## İndirmeler, varyantlar ve lisanslar
 
