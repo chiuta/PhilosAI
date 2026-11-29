@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CARTA-Colibri Biblioteca Locala cu A.I.+Unelte | PhilosAI</title>
+<title>CARTA-Colibri Biblioteca Locală cu A.I.+Unelte | PhilosAI</title>
 <meta name="description" content="CARTA-Colibri: bibliotecă locală cu A.I. și unelte — CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL și MindStorm. Local-first, fără cloud extern, fără urmărire.">
 <meta property="og:title" content="CARTA-Colibri Biblioteca Locala cu A.I.+Unelte">
 <meta property="og:description" content="Din fotografie sau scanare la document OCRizat, căutabil și structurat — local, fără cloud extern.">
@@ -50,7 +50,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpolygon points='24,3 44,12 40,34 24,45 8,34 4,12' fill='%23005a9c'/%3E%3Cpolygon points='24,10 37,16 34,31 24,38 14,31 11,16' fill='%23008ed4'/%3E%3Cpolygon points='24,16 31,28 17,28' fill='%23fff'/%3E%3C/svg%3E">
 <style>
 :root{
-  --blue:#005a9c; --deep:#04488d; --mid:#0a74b8; --sky:#008ed4; --ice:#cfe9f7; --mist:#f1f7fc;
+  --blue:#005a9c; --deep:#04488d; --mid:#0a74b8; --sky:#008ed4; --skytxt:#0070ad; --ice:#cfe9f7; --mist:#f1f7fc;
   --text:#444; --line:#d3e3ef; --white:#fff;
   --head:"Titillium Web","Segoe UI","Helvetica Neue",Roboto,Arial,sans-serif;
   --body:Roboto,"Segoe UI","Helvetica Neue",Arial,sans-serif;
@@ -73,7 +73,7 @@ section{scroll-margin-top:84px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--blue);margin-right:auto}
 .brand svg{width:46px;height:46px;flex:none}
 .brand b{display:block;font-family:var(--head);font-size:1.6rem;letter-spacing:.06em;line-height:1}
-.brand small{display:block;font-family:var(--head);font-size:.74rem;font-weight:700;letter-spacing:.12em;color:var(--sky);text-transform:uppercase;margin-top:3px}
+.brand small{display:block;font-family:var(--head);font-size:.74rem;font-weight:700;letter-spacing:.12em;color:var(--skytxt);text-transform:uppercase;margin-top:3px}
 .nav{display:flex;gap:6px;align-items:center}
 .nav a{position:relative;z-index:0;font-family:var(--head);font-weight:600;font-size:1.02rem;text-transform:uppercase;letter-spacing:.03em;color:var(--blue);text-decoration:none;padding:8px 14px}
 .nav a:hover{text-decoration:underline;text-underline-offset:5px}
@@ -105,7 +105,7 @@ h1{font-size:clamp(1.9rem,4.6vw,3.1rem);text-transform:uppercase;font-weight:700
 .btn.sm{font-size:.88rem;padding:7px 16px}
 .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:46px;text-align:left}
 .pillar{border-top:5px solid var(--sky);background:var(--mist);padding:22px 24px 24px;border-radius:0 0 8px 8px}
-.pillar .lab{font-family:var(--head);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);font-size:.85rem}
+.pillar .lab{font-family:var(--head);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--skytxt);font-size:.85rem}
 .pillar h3{font-size:1.5rem;text-transform:uppercase;margin:4px 0 8px}
 
 /* Sections */
@@ -736,7 +736,8 @@ footer a{color:#fff}
   function close(){box.classList.remove('open');btn.setAttribute('aria-expanded','false');}
   btn.addEventListener('click',function(e){e.stopPropagation();var o=box.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
   document.addEventListener('click',function(e){if(!box.contains(e.target))close();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('open')){close();btn.focus();}});
+  box.addEventListener('keydown',function(e){var bs=[].slice.call(list.querySelectorAll('button')),i=bs.indexOf(document.activeElement);if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();(bs[i+1]||bs[0]).focus();}else if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();(bs[i-1]||bs[bs.length-1]).focus();}else if(e.key==='Home'){e.preventDefault();bs[0].focus();}else if(e.key==='End'){e.preventDefault();bs[bs.length-1].focus();}});
 
   function set(lang){
     if(!L[lang])lang='ro';
@@ -744,11 +745,13 @@ footer a{color:#fff}
     document.documentElement.lang=lang;(function(){var h=L[lang].h1||document.querySelector('h1').textContent,d=L[lang].lead||'';document.title=h+' | PhilosAI';[['meta[name=description]',d],['meta[property="og:title"]',h],['meta[property="og:description"]',d]].forEach(function(x){var m=document.querySelector(x[0]);if(m&&x[1])m.setAttribute('content',x[1]);});})();document.documentElement.dir=RTL[lang]?'rtl':'ltr';
     code.textContent=lang.toUpperCase();
     [].forEach.call(list.querySelectorAll('button'),function(b){b.setAttribute('aria-current',b.getAttribute('data-l')===lang?'true':'false');});
+    if(window.__inited){try{localStorage.setItem('philosai-lang',lang);}catch(x){}}
     try{var u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u.toString());}catch(x){}
   }
   var q=null;try{q=new URL(location.href).searchParams.get('lang');}catch(x){}
   var nav=(navigator.language||'ro').slice(0,2).toLowerCase();
-  set(L[q]?q:(L[nav]?nav:'ro'));
+  var st=null;try{st=localStorage.getItem('philosai-lang');}catch(x){}
+  set(L[q]?q:(L[st]?st:(L[nav]?nav:'ro')));window.__inited=true;
 
   var burger=document.getElementById('burger'),menu=document.getElementById('nav');
   burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false');});
