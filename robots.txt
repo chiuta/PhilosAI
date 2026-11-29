@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://philosai.net/sitemap.xml
