@@ -8,12 +8,12 @@ D'une photo ou d'un scan à un document océrisé, interrogeable et structuré �
 
 ## Six applications, un seul flux
 
-- **CartaColibri** — Bibliothèque et interface. [Site](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Versions publiées](https://github.com/chiuta/CartaColibri/releases) · Licence: Apache-2.0
-- **Colibri Companion** — Orchestration local-first. [Site](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Versions publiées](https://github.com/chiuta/colibri-companion/releases) · Licence: Apache-2.0
-- **LegatorOCR** — Module OCR. [Site](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Versions publiées](https://github.com/chiuta/LegatorOCR/releases) · Licence: Apache-2.0
-- **PORUMBEL** — Capture depuis le téléphone. [Site](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Versions publiées](https://github.com/chiuta/PORUMBEL/releases) · Licence: Apache-2.0
-- **MindStorm** — Notes de réunion. [Site](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Versions publiées](https://github.com/chiuta/MindStorm/releases) · Licence: Apache-2.0
-- **TEZAUR** — Assistant de recherche. [Site](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Versions publiées](https://github.com/chiuta/TEZAUR/releases) · Licence: Apache-2.0
+- **CartaColibri** — Bibliothèque et interface. [Site](https://cartacolibri.philosai.net) · [GitHub](https://github.com/chiuta/CartaColibri) · [Versions publiées](https://github.com/chiuta/CartaColibri/releases) · Licence: Apache-2.0
+- **Colibri Companion** — Orchestration local-first. [Site](https://colibri-companion.philosai.net) · [GitHub](https://github.com/chiuta/colibri-companion) · [Versions publiées](https://github.com/chiuta/colibri-companion/releases) · Licence: Apache-2.0
+- **LegatorOCR** — Module OCR. [Site](https://legatorocr.philosai.net) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Versions publiées](https://github.com/chiuta/LegatorOCR/releases) · Licence: Apache-2.0
+- **PORUMBEL** — Capture depuis le téléphone. [Site](https://porumbel.philosai.net) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Versions publiées](https://github.com/chiuta/PORUMBEL/releases) · Licence: Apache-2.0
+- **MindStorm** — Notes de réunion. [Site](https://mindstorm.philosai.net) · [GitHub](https://github.com/chiuta/MindStorm) · [Versions publiées](https://github.com/chiuta/MindStorm/releases) · Licence: Apache-2.0
+- **TEZAUR** — Assistant de recherche. [Site](https://tezaur.philosai.net) · [GitHub](https://github.com/chiuta/TEZAUR) · [Versions publiées](https://github.com/chiuta/TEZAUR/releases) · Licence: Apache-2.0
 
 ## Téléchargements, variantes et licences
 

@@ -8,12 +8,12 @@ Bir fotoğraftan ya da taramadan, metni tanınmış, aranabilir ve yapılandır�
 
 ## Altı uygulama, tek akış
 
-- **CartaColibri** — Kütüphane ve arayüz. [Site](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Sürümler](https://github.com/chiuta/CartaColibri/releases) · Lisans: Apache-2.0
-- **Colibri Companion** — Local-first düzenleme. [Site](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Sürümler](https://github.com/chiuta/colibri-companion/releases) · Lisans: Apache-2.0
-- **LegatorOCR** — OCR eklentisi. [Site](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Sürümler](https://github.com/chiuta/LegatorOCR/releases) · Lisans: Apache-2.0
-- **PORUMBEL** — Telefondan yakalama. [Site](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Sürümler](https://github.com/chiuta/PORUMBEL/releases) · Lisans: Apache-2.0
-- **MindStorm** — Toplantı notları. [Site](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Sürümler](https://github.com/chiuta/MindStorm/releases) · Lisans: Apache-2.0
-- **TEZAUR** — Araştırma asistanı. [Site](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Sürümler](https://github.com/chiuta/TEZAUR/releases) · Lisans: Apache-2.0
+- **CartaColibri** — Kütüphane ve arayüz. [Site](https://cartacolibri.philosai.net) · [GitHub](https://github.com/chiuta/CartaColibri) · [Sürümler](https://github.com/chiuta/CartaColibri/releases) · Lisans: Apache-2.0
+- **Colibri Companion** — Local-first düzenleme. [Site](https://colibri-companion.philosai.net) · [GitHub](https://github.com/chiuta/colibri-companion) · [Sürümler](https://github.com/chiuta/colibri-companion/releases) · Lisans: Apache-2.0
+- **LegatorOCR** — OCR eklentisi. [Site](https://legatorocr.philosai.net) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Sürümler](https://github.com/chiuta/LegatorOCR/releases) · Lisans: Apache-2.0
+- **PORUMBEL** — Telefondan yakalama. [Site](https://porumbel.philosai.net) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Sürümler](https://github.com/chiuta/PORUMBEL/releases) · Lisans: Apache-2.0
+- **MindStorm** — Toplantı notları. [Site](https://mindstorm.philosai.net) · [GitHub](https://github.com/chiuta/MindStorm) · [Sürümler](https://github.com/chiuta/MindStorm/releases) · Lisans: Apache-2.0
+- **TEZAUR** — Araştırma asistanı. [Site](https://tezaur.philosai.net) · [GitHub](https://github.com/chiuta/TEZAUR) · [Sürümler](https://github.com/chiuta/TEZAUR/releases) · Lisans: Apache-2.0
 
 ## İndirmeler, varyantlar ve lisanslar
 

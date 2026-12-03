@@ -8,12 +8,12 @@
 
 ## Шість аплікацій, єден процес
 
-- **CartaColibri** — Бібліотека і інтерфейс. [Сайт](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Выданя](https://github.com/chiuta/CartaColibri/releases) · Ліцензія: Apache-2.0
-- **Colibri Companion** — Local-first оркестрація. [Сайт](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Выданя](https://github.com/chiuta/colibri-companion/releases) · Ліцензія: Apache-2.0
-- **LegatorOCR** — Додаток OCR. [Сайт](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Выданя](https://github.com/chiuta/LegatorOCR/releases) · Ліцензія: Apache-2.0
-- **PORUMBEL** — Захопліня з телефона. [Сайт](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Выданя](https://github.com/chiuta/PORUMBEL/releases) · Ліцензія: Apache-2.0
-- **MindStorm** — Нотаткы зо стрічі. [Сайт](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Выданя](https://github.com/chiuta/MindStorm/releases) · Ліцензія: Apache-2.0
-- **TEZAUR** — Дослідницькый асістент. [Сайт](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Выданя](https://github.com/chiuta/TEZAUR/releases) · Ліцензія: Apache-2.0
+- **CartaColibri** — Бібліотека і інтерфейс. [Сайт](https://cartacolibri.philosai.net) · [GitHub](https://github.com/chiuta/CartaColibri) · [Выданя](https://github.com/chiuta/CartaColibri/releases) · Ліцензія: Apache-2.0
+- **Colibri Companion** — Local-first оркестрація. [Сайт](https://colibri-companion.philosai.net) · [GitHub](https://github.com/chiuta/colibri-companion) · [Выданя](https://github.com/chiuta/colibri-companion/releases) · Ліцензія: Apache-2.0
+- **LegatorOCR** — Додаток OCR. [Сайт](https://legatorocr.philosai.net) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Выданя](https://github.com/chiuta/LegatorOCR/releases) · Ліцензія: Apache-2.0
+- **PORUMBEL** — Захопліня з телефона. [Сайт](https://porumbel.philosai.net) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Выданя](https://github.com/chiuta/PORUMBEL/releases) · Ліцензія: Apache-2.0
+- **MindStorm** — Нотаткы зо стрічі. [Сайт](https://mindstorm.philosai.net) · [GitHub](https://github.com/chiuta/MindStorm) · [Выданя](https://github.com/chiuta/MindStorm/releases) · Ліцензія: Apache-2.0
+- **TEZAUR** — Дослідницькый асістент. [Сайт](https://tezaur.philosai.net) · [GitHub](https://github.com/chiuta/TEZAUR) · [Выданя](https://github.com/chiuta/TEZAUR/releases) · Ліцензія: Apache-2.0
 
 ## Звантажіня, варіанты і ліцензії
 

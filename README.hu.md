@@ -8,12 +8,12 @@ Egy fényképtől vagy szkenneléstől az OCR-rel feldolgozott, kereshető, stru
 
 ## Hat alkalmazás, egyetlen munkafolyamat
 
-- **CartaColibri** — Könyvtár és felület. [Weboldal](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Kiadások](https://github.com/chiuta/CartaColibri/releases) · Licenc: Apache-2.0
-- **Colibri Companion** — Local-first vezénylés. [Weboldal](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Kiadások](https://github.com/chiuta/colibri-companion/releases) · Licenc: Apache-2.0
-- **LegatorOCR** — OCR-bővítmény. [Weboldal](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Kiadások](https://github.com/chiuta/LegatorOCR/releases) · Licenc: Apache-2.0
-- **PORUMBEL** — Rögzítés telefonról. [Weboldal](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Kiadások](https://github.com/chiuta/PORUMBEL/releases) · Licenc: Apache-2.0
-- **MindStorm** — Értekezlet-jegyzetek. [Weboldal](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Kiadások](https://github.com/chiuta/MindStorm/releases) · Licenc: Apache-2.0
-- **TEZAUR** — Kutatási asszisztens. [Weboldal](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Kiadások](https://github.com/chiuta/TEZAUR/releases) · Licenc: Apache-2.0
+- **CartaColibri** — Könyvtár és felület. [Weboldal](https://cartacolibri.philosai.net) · [GitHub](https://github.com/chiuta/CartaColibri) · [Kiadások](https://github.com/chiuta/CartaColibri/releases) · Licenc: Apache-2.0
+- **Colibri Companion** — Local-first vezénylés. [Weboldal](https://colibri-companion.philosai.net) · [GitHub](https://github.com/chiuta/colibri-companion) · [Kiadások](https://github.com/chiuta/colibri-companion/releases) · Licenc: Apache-2.0
+- **LegatorOCR** — OCR-bővítmény. [Weboldal](https://legatorocr.philosai.net) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Kiadások](https://github.com/chiuta/LegatorOCR/releases) · Licenc: Apache-2.0
+- **PORUMBEL** — Rögzítés telefonról. [Weboldal](https://porumbel.philosai.net) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Kiadások](https://github.com/chiuta/PORUMBEL/releases) · Licenc: Apache-2.0
+- **MindStorm** — Értekezlet-jegyzetek. [Weboldal](https://mindstorm.philosai.net) · [GitHub](https://github.com/chiuta/MindStorm) · [Kiadások](https://github.com/chiuta/MindStorm/releases) · Licenc: Apache-2.0
+- **TEZAUR** — Kutatási asszisztens. [Weboldal](https://tezaur.philosai.net) · [GitHub](https://github.com/chiuta/TEZAUR) · [Kiadások](https://github.com/chiuta/TEZAUR/releases) · Licenc: Apache-2.0
 
 ## Letöltések, változatok és licencek
 

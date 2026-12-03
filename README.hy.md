@@ -8,12 +8,12 @@
 
 ## Վեց հավելված, մեկ ընթացք
 
-- **CartaColibri** — Գրադարան և ինտերֆեյս. [Կայք](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Թողարկումներ](https://github.com/chiuta/CartaColibri/releases) · Արտոնագիր: Apache-2.0
-- **Colibri Companion** — Local-first համակարգում. [Կայք](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Թողարկումներ](https://github.com/chiuta/colibri-companion/releases) · Արտոնագիր: Apache-2.0
-- **LegatorOCR** — OCR հավելում. [Կայք](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Թողարկումներ](https://github.com/chiuta/LegatorOCR/releases) · Արտոնագիր: Apache-2.0
-- **PORUMBEL** — Գրանցում հեռախոսից. [Կայք](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Թողարկումներ](https://github.com/chiuta/PORUMBEL/releases) · Արտոնագիր: Apache-2.0
-- **MindStorm** — Հանդիպումների նշումներ. [Կայք](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Թողարկումներ](https://github.com/chiuta/MindStorm/releases) · Արտոնագիր: Apache-2.0
-- **TEZAUR** — Հետազոտական օգնական. [Կայք](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Թողարկումներ](https://github.com/chiuta/TEZAUR/releases) · Արտոնագիր: Apache-2.0
+- **CartaColibri** — Գրադարան և ինտերֆեյս. [Կայք](https://cartacolibri.philosai.net) · [GitHub](https://github.com/chiuta/CartaColibri) · [Թողարկումներ](https://github.com/chiuta/CartaColibri/releases) · Արտոնագիր: Apache-2.0
+- **Colibri Companion** — Local-first համակարգում. [Կայք](https://colibri-companion.philosai.net) · [GitHub](https://github.com/chiuta/colibri-companion) · [Թողարկումներ](https://github.com/chiuta/colibri-companion/releases) · Արտոնագիր: Apache-2.0
+- **LegatorOCR** — OCR հավելում. [Կայք](https://legatorocr.philosai.net) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Թողարկումներ](https://github.com/chiuta/LegatorOCR/releases) · Արտոնագիր: Apache-2.0
+- **PORUMBEL** — Գրանցում հեռախոսից. [Կայք](https://porumbel.philosai.net) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Թողարկումներ](https://github.com/chiuta/PORUMBEL/releases) · Արտոնագիր: Apache-2.0
+- **MindStorm** — Հանդիպումների նշումներ. [Կայք](https://mindstorm.philosai.net) · [GitHub](https://github.com/chiuta/MindStorm) · [Թողարկումներ](https://github.com/chiuta/MindStorm/releases) · Արտոնագիր: Apache-2.0
+- **TEZAUR** — Հետազոտական օգնական. [Կայք](https://tezaur.philosai.net) · [GitHub](https://github.com/chiuta/TEZAUR) · [Թողարկումներ](https://github.com/chiuta/TEZAUR/releases) · Արտոնագիր: Apache-2.0
 
 ## Ներբեռնումներ, տարբերակներ և արտոնագրեր
 

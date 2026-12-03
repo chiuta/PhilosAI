@@ -8,12 +8,12 @@ Od fotografije ili skena do dokumenta s prepoznatim tekstom, pretraživog i stru
 
 ## Šest aplikacija, jedan tok
 
-- **CartaColibri** — Knjižnica i sučelje. [Stranica](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Izdanja](https://github.com/chiuta/CartaColibri/releases) · Licencija: Apache-2.0
-- **Colibri Companion** — Local-first orkestracija. [Stranica](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Izdanja](https://github.com/chiuta/colibri-companion/releases) · Licencija: Apache-2.0
-- **LegatorOCR** — OCR dodatak. [Stranica](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Izdanja](https://github.com/chiuta/LegatorOCR/releases) · Licencija: Apache-2.0
-- **PORUMBEL** — Snimanje s telefona. [Stranica](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Izdanja](https://github.com/chiuta/PORUMBEL/releases) · Licencija: Apache-2.0
-- **MindStorm** — Bilješke sa sastanaka. [Stranica](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Izdanja](https://github.com/chiuta/MindStorm/releases) · Licencija: Apache-2.0
-- **TEZAUR** — Istraživački asistent. [Stranica](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Izdanja](https://github.com/chiuta/TEZAUR/releases) · Licencija: Apache-2.0
+- **CartaColibri** — Knjižnica i sučelje. [Stranica](https://cartacolibri.philosai.net) · [GitHub](https://github.com/chiuta/CartaColibri) · [Izdanja](https://github.com/chiuta/CartaColibri/releases) · Licencija: Apache-2.0
+- **Colibri Companion** — Local-first orkestracija. [Stranica](https://colibri-companion.philosai.net) · [GitHub](https://github.com/chiuta/colibri-companion) · [Izdanja](https://github.com/chiuta/colibri-companion/releases) · Licencija: Apache-2.0
+- **LegatorOCR** — OCR dodatak. [Stranica](https://legatorocr.philosai.net) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Izdanja](https://github.com/chiuta/LegatorOCR/releases) · Licencija: Apache-2.0
+- **PORUMBEL** — Snimanje s telefona. [Stranica](https://porumbel.philosai.net) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Izdanja](https://github.com/chiuta/PORUMBEL/releases) · Licencija: Apache-2.0
+- **MindStorm** — Bilješke sa sastanaka. [Stranica](https://mindstorm.philosai.net) · [GitHub](https://github.com/chiuta/MindStorm) · [Izdanja](https://github.com/chiuta/MindStorm/releases) · Licencija: Apache-2.0
+- **TEZAUR** — Istraživački asistent. [Stranica](https://tezaur.philosai.net) · [GitHub](https://github.com/chiuta/TEZAUR) · [Izdanja](https://github.com/chiuta/TEZAUR/releases) · Licencija: Apache-2.0
 
 ## Preuzimanja, varijante i licencije
 

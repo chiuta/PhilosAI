@@ -8,12 +8,12 @@ De la o fotografie sau o scanare la un document OCRizat, căutabil și structura
 
 ## Șase aplicații, un singur flux
 
-- **CartaColibri** — Bibliotecă și interfață. [Site](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Versiuni publicate](https://github.com/chiuta/CartaColibri/releases) · Licență: Apache-2.0
-- **Colibri Companion** — Orchestrare local-first. [Site](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Versiuni publicate](https://github.com/chiuta/colibri-companion/releases) · Licență: Apache-2.0
-- **LegatorOCR** — Add-on OCR. [Site](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Versiuni publicate](https://github.com/chiuta/LegatorOCR/releases) · Licență: Apache-2.0
-- **PORUMBEL** — Captură de pe telefon. [Site](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Versiuni publicate](https://github.com/chiuta/PORUMBEL/releases) · Licență: Apache-2.0
-- **MindStorm** — Notițe de ședință. [Site](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Versiuni publicate](https://github.com/chiuta/MindStorm/releases) · Licență: Apache-2.0
-- **TEZAUR** — Asistent de cercetare. [Site](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Versiuni publicate](https://github.com/chiuta/TEZAUR/releases) · Licență: Apache-2.0
+- **CartaColibri** — Bibliotecă și interfață. [Site](https://cartacolibri.philosai.net) · [GitHub](https://github.com/chiuta/CartaColibri) · [Versiuni publicate](https://github.com/chiuta/CartaColibri/releases) · Licență: Apache-2.0
+- **Colibri Companion** — Orchestrare local-first. [Site](https://colibri-companion.philosai.net) · [GitHub](https://github.com/chiuta/colibri-companion) · [Versiuni publicate](https://github.com/chiuta/colibri-companion/releases) · Licență: Apache-2.0
+- **LegatorOCR** — Add-on OCR. [Site](https://legatorocr.philosai.net) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Versiuni publicate](https://github.com/chiuta/LegatorOCR/releases) · Licență: Apache-2.0
+- **PORUMBEL** — Captură de pe telefon. [Site](https://porumbel.philosai.net) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Versiuni publicate](https://github.com/chiuta/PORUMBEL/releases) · Licență: Apache-2.0
+- **MindStorm** — Notițe de ședință. [Site](https://mindstorm.philosai.net) · [GitHub](https://github.com/chiuta/MindStorm) · [Versiuni publicate](https://github.com/chiuta/MindStorm/releases) · Licență: Apache-2.0
+- **TEZAUR** — Asistent de cercetare. [Site](https://tezaur.philosai.net) · [GitHub](https://github.com/chiuta/TEZAUR) · [Versiuni publicate](https://github.com/chiuta/TEZAUR/releases) · Licență: Apache-2.0
 
 ## Descărcări, variante și licențe
 
