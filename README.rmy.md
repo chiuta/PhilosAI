@@ -8,12 +8,12 @@ Katar jekh fotografija vaj skenija ko dokumento le prindžardo teksto, so šaj t
 
 ## Šov aplikaciji, jekh droma
 
-- **CartaColibri** — Biblioteka thaj interfejso. [Sajti](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Izdanja](https://github.com/chiuta/CartaColibri/releases) · Licenca: MIT
+- **CartaColibri** — Biblioteka thaj interfejso. [Sajti](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Izdanja](https://github.com/chiuta/CartaColibri/releases) · Licenca: Apache-2.0
 - **Colibri Companion** — Local-first organizipe. [Sajti](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Izdanja](https://github.com/chiuta/colibri-companion/releases) · Licenca: Apache-2.0
-- **LegatorOCR** — OCR add-on. [Sajti](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Izdanja](https://github.com/chiuta/LegatorOCR/releases) · Licenca: MIT
-- **PORUMBEL** — Lipe katar o telefono. [Sajti](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Izdanja](https://github.com/chiuta/PORUMBEL/releases) · Licenca: MIT
-- **MindStorm** — Notici katar e kidipe. [Sajti](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Izdanja](https://github.com/chiuta/MindStorm/releases) · Licenca: MIT
-- **TEZAUR** — Ažutipe vaš o rodipe. [Sajti](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Izdanja](https://github.com/chiuta/TEZAUR/releases) · Licenca: MIT
+- **LegatorOCR** — OCR add-on. [Sajti](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Izdanja](https://github.com/chiuta/LegatorOCR/releases) · Licenca: Apache-2.0
+- **PORUMBEL** — Lipe katar o telefono. [Sajti](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Izdanja](https://github.com/chiuta/PORUMBEL/releases) · Licenca: Apache-2.0
+- **MindStorm** — Notici katar e kidipe. [Sajti](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Izdanja](https://github.com/chiuta/MindStorm/releases) · Licenca: Apache-2.0
+- **TEZAUR** — Ažutipe vaš o rodipe. [Sajti](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Izdanja](https://github.com/chiuta/TEZAUR/releases) · Licenca: Apache-2.0
 
 ## Čhudipe, variante thaj licenci
 

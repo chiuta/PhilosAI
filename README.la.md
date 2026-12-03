@@ -8,12 +8,12 @@ Ab imagine photographica vel scansione ad documentum cum textu cognito, quaerend
 
 ## Sex applicationes, unus cursus
 
-- **CartaColibri** — Bibliotheca et interfacies. [Situs](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Editiones](https://github.com/chiuta/CartaColibri/releases) · Licentia: MIT
+- **CartaColibri** — Bibliotheca et interfacies. [Situs](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Editiones](https://github.com/chiuta/CartaColibri/releases) · Licentia: Apache-2.0
 - **Colibri Companion** — Orchestratio local-first. [Situs](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Editiones](https://github.com/chiuta/colibri-companion/releases) · Licentia: Apache-2.0
-- **LegatorOCR** — Additamentum OCR. [Situs](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Editiones](https://github.com/chiuta/LegatorOCR/releases) · Licentia: MIT
-- **PORUMBEL** — Captura e telephono. [Situs](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Editiones](https://github.com/chiuta/PORUMBEL/releases) · Licentia: MIT
-- **MindStorm** — Notae conventuum. [Situs](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Editiones](https://github.com/chiuta/MindStorm/releases) · Licentia: MIT
-- **TEZAUR** — Adiutor investigationis. [Situs](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Editiones](https://github.com/chiuta/TEZAUR/releases) · Licentia: MIT
+- **LegatorOCR** — Additamentum OCR. [Situs](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Editiones](https://github.com/chiuta/LegatorOCR/releases) · Licentia: Apache-2.0
+- **PORUMBEL** — Captura e telephono. [Situs](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Editiones](https://github.com/chiuta/PORUMBEL/releases) · Licentia: Apache-2.0
+- **MindStorm** — Notae conventuum. [Situs](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Editiones](https://github.com/chiuta/MindStorm/releases) · Licentia: Apache-2.0
+- **TEZAUR** — Adiutor investigationis. [Situs](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Editiones](https://github.com/chiuta/TEZAUR/releases) · Licentia: Apache-2.0
 
 ## Onera, varietates et licentiae
 

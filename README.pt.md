@@ -8,12 +8,12 @@ De uma fotografia ou digitalização a um documento com OCR, pesquisável e estr
 
 ## Seis aplicações, um só fluxo
 
-- **CartaColibri** — Biblioteca e interface. [Site](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Versões publicadas](https://github.com/chiuta/CartaColibri/releases) · Licença: MIT
+- **CartaColibri** — Biblioteca e interface. [Site](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Versões publicadas](https://github.com/chiuta/CartaColibri/releases) · Licença: Apache-2.0
 - **Colibri Companion** — Orquestração local-first. [Site](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Versões publicadas](https://github.com/chiuta/colibri-companion/releases) · Licença: Apache-2.0
-- **LegatorOCR** — Extensão OCR. [Site](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Versões publicadas](https://github.com/chiuta/LegatorOCR/releases) · Licença: MIT
-- **PORUMBEL** — Captura a partir do telemóvel. [Site](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Versões publicadas](https://github.com/chiuta/PORUMBEL/releases) · Licença: MIT
-- **MindStorm** — Notas de reunião. [Site](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Versões publicadas](https://github.com/chiuta/MindStorm/releases) · Licença: MIT
-- **TEZAUR** — Assistente de investigação. [Site](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Versões publicadas](https://github.com/chiuta/TEZAUR/releases) · Licença: MIT
+- **LegatorOCR** — Extensão OCR. [Site](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Versões publicadas](https://github.com/chiuta/LegatorOCR/releases) · Licença: Apache-2.0
+- **PORUMBEL** — Captura a partir do telemóvel. [Site](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Versões publicadas](https://github.com/chiuta/PORUMBEL/releases) · Licença: Apache-2.0
+- **MindStorm** — Notas de reunião. [Site](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Versões publicadas](https://github.com/chiuta/MindStorm/releases) · Licença: Apache-2.0
+- **TEZAUR** — Assistente de investigação. [Site](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Versões publicadas](https://github.com/chiuta/TEZAUR/releases) · Licença: Apache-2.0
 
 ## Transferências, variantes e licenças
 

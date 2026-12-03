@@ -8,12 +8,12 @@ Fotoğrafdan yaki taramadan tanılğan metinli, qıdırıla bilgen ve yapıland�
 
 ## Altı ilova, bir aqış
 
-- **CartaColibri** — Kitaphane ve arayüz. [Sayt](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Neşirler](https://github.com/chiuta/CartaColibri/releases) · Litsenziya: MIT
+- **CartaColibri** — Kitaphane ve arayüz. [Sayt](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Neşirler](https://github.com/chiuta/CartaColibri/releases) · Litsenziya: Apache-2.0
 - **Colibri Companion** — Local-first idare. [Sayt](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Neşirler](https://github.com/chiuta/colibri-companion/releases) · Litsenziya: Apache-2.0
-- **LegatorOCR** — OCR qoşuntısı. [Sayt](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Neşirler](https://github.com/chiuta/LegatorOCR/releases) · Litsenziya: MIT
-- **PORUMBEL** — Telefondan tutmaq. [Sayt](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Neşirler](https://github.com/chiuta/PORUMBEL/releases) · Litsenziya: MIT
-- **MindStorm** — Toplantı notaları. [Sayt](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Neşirler](https://github.com/chiuta/MindStorm/releases) · Litsenziya: MIT
-- **TEZAUR** — Tedqiqat yardımcısı. [Sayt](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Neşirler](https://github.com/chiuta/TEZAUR/releases) · Litsenziya: MIT
+- **LegatorOCR** — OCR qoşuntısı. [Sayt](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Neşirler](https://github.com/chiuta/LegatorOCR/releases) · Litsenziya: Apache-2.0
+- **PORUMBEL** — Telefondan tutmaq. [Sayt](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Neşirler](https://github.com/chiuta/PORUMBEL/releases) · Litsenziya: Apache-2.0
+- **MindStorm** — Toplantı notaları. [Sayt](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Neşirler](https://github.com/chiuta/MindStorm/releases) · Litsenziya: Apache-2.0
+- **TEZAUR** — Tedqiqat yardımcısı. [Sayt](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Neşirler](https://github.com/chiuta/TEZAUR/releases) · Litsenziya: Apache-2.0
 
 ## Yüklemeler, çeşitler ve litsenziyalar
 

@@ -8,12 +8,12 @@ De una foto o un escaneo a un documento con OCR, buscable y estructurado — en 
 
 ## Seis aplicaciones, un solo flujo
 
-- **CartaColibri** — Biblioteca e interfaz. [Sitio](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Versiones](https://github.com/chiuta/CartaColibri/releases) · Licencia: MIT
+- **CartaColibri** — Biblioteca e interfaz. [Sitio](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Versiones](https://github.com/chiuta/CartaColibri/releases) · Licencia: Apache-2.0
 - **Colibri Companion** — Orquestación local-first. [Sitio](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Versiones](https://github.com/chiuta/colibri-companion/releases) · Licencia: Apache-2.0
-- **LegatorOCR** — Complemento OCR. [Sitio](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Versiones](https://github.com/chiuta/LegatorOCR/releases) · Licencia: MIT
-- **PORUMBEL** — Captura desde el teléfono. [Sitio](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Versiones](https://github.com/chiuta/PORUMBEL/releases) · Licencia: MIT
-- **MindStorm** — Notas de reunión. [Sitio](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Versiones](https://github.com/chiuta/MindStorm/releases) · Licencia: MIT
-- **TEZAUR** — Asistente de investigación. [Sitio](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Versiones](https://github.com/chiuta/TEZAUR/releases) · Licencia: MIT
+- **LegatorOCR** — Complemento OCR. [Sitio](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Versiones](https://github.com/chiuta/LegatorOCR/releases) · Licencia: Apache-2.0
+- **PORUMBEL** — Captura desde el teléfono. [Sitio](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Versiones](https://github.com/chiuta/PORUMBEL/releases) · Licencia: Apache-2.0
+- **MindStorm** — Notas de reunión. [Sitio](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Versiones](https://github.com/chiuta/MindStorm/releases) · Licencia: Apache-2.0
+- **TEZAUR** — Asistente de investigación. [Sitio](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Versiones](https://github.com/chiuta/TEZAUR/releases) · Licencia: Apache-2.0
 
 ## Descargas, variantes y licencias
 

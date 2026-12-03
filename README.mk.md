@@ -8,12 +8,12 @@
 
 ## Шест апликации, еден тек
 
-- **CartaColibri** — Библиотека и интерфејс. [Страница](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Изданија](https://github.com/chiuta/CartaColibri/releases) · Лиценца: MIT
+- **CartaColibri** — Библиотека и интерфејс. [Страница](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Изданија](https://github.com/chiuta/CartaColibri/releases) · Лиценца: Apache-2.0
 - **Colibri Companion** — Local-first оркестрација. [Страница](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Изданија](https://github.com/chiuta/colibri-companion/releases) · Лиценца: Apache-2.0
-- **LegatorOCR** — OCR додаток. [Страница](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Изданија](https://github.com/chiuta/LegatorOCR/releases) · Лиценца: MIT
-- **PORUMBEL** — Снимање од телефон. [Страница](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Изданија](https://github.com/chiuta/PORUMBEL/releases) · Лиценца: MIT
-- **MindStorm** — Белешки од средби. [Страница](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Изданија](https://github.com/chiuta/MindStorm/releases) · Лиценца: MIT
-- **TEZAUR** — Истражувачки асистент. [Страница](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Изданија](https://github.com/chiuta/TEZAUR/releases) · Лиценца: MIT
+- **LegatorOCR** — OCR додаток. [Страница](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Изданија](https://github.com/chiuta/LegatorOCR/releases) · Лиценца: Apache-2.0
+- **PORUMBEL** — Снимање од телефон. [Страница](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Изданија](https://github.com/chiuta/PORUMBEL/releases) · Лиценца: Apache-2.0
+- **MindStorm** — Белешки од средби. [Страница](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Изданија](https://github.com/chiuta/MindStorm/releases) · Лиценца: Apache-2.0
+- **TEZAUR** — Истражувачки асистент. [Страница](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Изданија](https://github.com/chiuta/TEZAUR/releases) · Лиценца: Apache-2.0
 
 ## Преземања, варијанти и лиценци
 

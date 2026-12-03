@@ -8,12 +8,12 @@ Od fotografie nebo skenu k dokumentu s rozpoznaným textem, prohledávatelnému 
 
 ## Šest aplikací, jeden tok
 
-- **CartaColibri** — Knihovna a rozhraní. [Web](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Vydání](https://github.com/chiuta/CartaColibri/releases) · Licence: MIT
+- **CartaColibri** — Knihovna a rozhraní. [Web](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Vydání](https://github.com/chiuta/CartaColibri/releases) · Licence: Apache-2.0
 - **Colibri Companion** — Orchestrace local-first. [Web](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Vydání](https://github.com/chiuta/colibri-companion/releases) · Licence: Apache-2.0
-- **LegatorOCR** — Doplněk OCR. [Web](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Vydání](https://github.com/chiuta/LegatorOCR/releases) · Licence: MIT
-- **PORUMBEL** — Zachycení z telefonu. [Web](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Vydání](https://github.com/chiuta/PORUMBEL/releases) · Licence: MIT
-- **MindStorm** — Zápisky ze schůzek. [Web](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Vydání](https://github.com/chiuta/MindStorm/releases) · Licence: MIT
-- **TEZAUR** — Výzkumný asistent. [Web](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Vydání](https://github.com/chiuta/TEZAUR/releases) · Licence: MIT
+- **LegatorOCR** — Doplněk OCR. [Web](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Vydání](https://github.com/chiuta/LegatorOCR/releases) · Licence: Apache-2.0
+- **PORUMBEL** — Zachycení z telefonu. [Web](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Vydání](https://github.com/chiuta/PORUMBEL/releases) · Licence: Apache-2.0
+- **MindStorm** — Zápisky ze schůzek. [Web](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Vydání](https://github.com/chiuta/MindStorm/releases) · Licence: Apache-2.0
+- **TEZAUR** — Výzkumný asistent. [Web](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Vydání](https://github.com/chiuta/TEZAUR/releases) · Licence: Apache-2.0
 
 ## Stažení, varianty a licence
 

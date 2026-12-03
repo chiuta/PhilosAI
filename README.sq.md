@@ -8,12 +8,12 @@ Nga një foto ose skanim te një dokument me tekst të njohur, i kërkueshëm dh
 
 ## Gjashtë aplikacione, një rrjedhë
 
-- **CartaColibri** — Biblioteka dhe ndërfaqja. [Faqja](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Botime](https://github.com/chiuta/CartaColibri/releases) · Licenca: MIT
+- **CartaColibri** — Biblioteka dhe ndërfaqja. [Faqja](https://cartacolibri.chiuta.ro) · [GitHub](https://github.com/chiuta/CartaColibri) · [Botime](https://github.com/chiuta/CartaColibri/releases) · Licenca: Apache-2.0
 - **Colibri Companion** — Orkestrim local-first. [Faqja](https://colibri-companion.chiuta.ro) · [GitHub](https://github.com/chiuta/colibri-companion) · [Botime](https://github.com/chiuta/colibri-companion/releases) · Licenca: Apache-2.0
-- **LegatorOCR** — Shtesë OCR. [Faqja](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Botime](https://github.com/chiuta/LegatorOCR/releases) · Licenca: MIT
-- **PORUMBEL** — Kapje nga telefoni. [Faqja](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Botime](https://github.com/chiuta/PORUMBEL/releases) · Licenca: MIT
-- **MindStorm** — Shënime mbledhjesh. [Faqja](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Botime](https://github.com/chiuta/MindStorm/releases) · Licenca: MIT
-- **TEZAUR** — Asistent kërkimi. [Faqja](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Botime](https://github.com/chiuta/TEZAUR/releases) · Licenca: MIT
+- **LegatorOCR** — Shtesë OCR. [Faqja](https://legatorocr.chiuta.ro) · [GitHub](https://github.com/chiuta/LegatorOCR) · [Botime](https://github.com/chiuta/LegatorOCR/releases) · Licenca: Apache-2.0
+- **PORUMBEL** — Kapje nga telefoni. [Faqja](https://porumbel.chiuta.ro) · [GitHub](https://github.com/chiuta/PORUMBEL) · [Botime](https://github.com/chiuta/PORUMBEL/releases) · Licenca: Apache-2.0
+- **MindStorm** — Shënime mbledhjesh. [Faqja](https://mindstorm.chiuta.ro) · [GitHub](https://github.com/chiuta/MindStorm) · [Botime](https://github.com/chiuta/MindStorm/releases) · Licenca: Apache-2.0
+- **TEZAUR** — Asistent kërkimi. [Faqja](https://tezaur.chiuta.ro) · [GitHub](https://github.com/chiuta/TEZAUR) · [Botime](https://github.com/chiuta/TEZAUR/releases) · Licenca: Apache-2.0
 
 ## Shkarkime, variante dhe licenca
 
