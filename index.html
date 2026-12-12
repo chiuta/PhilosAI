@@ -2,12 +2,15 @@
 <html lang="ro">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wAwnBcgXMQWNOi4eKbXI6q50H3IY7H+f8E/1/aPGyEs=' 'sha256-Hi/rhkBDVZ8Fesm6uU/4iAcs9v1FlhcVUtmG7Gzk7lE='; style-src 'sha256-bb/hEAs/oGDY72Sdb77v3eYMxs+nukeP0OYUaeJNNnE='; style-src-attr 'none'; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CARTA-Colibri Biblioteca Locală cu A.I.+Unelte | PhilosAI</title>
-<meta name="description" content="CARTA-Colibri: bibliotecă locală cu A.I. și unelte — CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL, MindStorm și TEZAUR. Local-first, fără cloud extern, fără urmărire.">
+<meta name="description" content="CARTA-Colibri: bibliotecă locală cu A.I. și unelte — CartaColibri, Colibri Companion, LegatorOCR, PORUMBEL, MindStorm, TEZAUR. Fără cloud extern, fără urmărire.">
 <meta property="og:title" content="CARTA-Colibri Biblioteca Locala cu A.I.+Unelte">
 <meta property="og:description" content="Din fotografie sau scanare la document OCRizat, căutabil și structurat — local, fără cloud extern.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="PhilosAI">
+<meta property="og:locale" content="ro_RO">
 <meta property="og:url" content="https://philosai.net/">
 <link rel="canonical" href="https://philosai.net/">
 <link rel="alternate" hreflang="ro" href="https://philosai.net/?lang=ro">
@@ -268,6 +271,7 @@ body.deckmode .nav,body.deckmode .burger{display:none!important}
 @media print{#deck,.slidebtn{display:none!important}}
 @media print{.top,.skip,.lang,.burger,.banner{display:none!important}body{font-size:12pt}.card,.adv,.dl{box-shadow:none;break-inside:avoid}a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;word-break:break-all}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.bg-mist{background:var(--mist)}
 </style>
 </head>
 <body>
@@ -333,7 +337,7 @@ body.deckmode .nav,body.deckmode .burger{display:none!important}
   </div>
 </section>
 
-<section id="aplicatii" class="pad" style="background:var(--mist)">
+<section id="aplicatii" class="pad bg-mist">
   <div class="wrap">
     <div class="sec-head"><h2 data-i="apps_h">Șase aplicații, un singur flux</h2><p data-i="apps_p">Fiecare are un rol clar: documentele devin resurse locale căutabile, structurate și reutilizabile.</p></div>
     <div class="apps">
@@ -838,7 +842,7 @@ body.deckmode .nav,body.deckmode .burger{display:none!important}
   box.addEventListener('keydown',function(e){var bs=[].slice.call(list.querySelectorAll('button')),i=bs.indexOf(document.activeElement);if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();(bs[i+1]||bs[0]).focus();}else if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();(bs[i-1]||bs[bs.length-1]).focus();}else if(e.key==='Home'){e.preventDefault();bs[0].focus();}else if(e.key==='End'){e.preventDefault();bs[bs.length-1].focus();}});
 
   function set(lang){
-    if(!L[lang])lang='ro';
+    if(!Object.prototype.hasOwnProperty.call(L,lang))lang='ro';
     els.forEach(function(e){var v=L[lang][e.getAttribute('data-i')];if(v!=null)e.textContent=v;});
     [].forEach.call(document.querySelectorAll('[data-ia]'),function(e){var v=L[lang][e.getAttribute('data-ia')];if(v)e.setAttribute('aria-label',v);});
     document.documentElement.lang=lang;(function(){var h=L[lang].h1||document.querySelector('h1').textContent,d=L[lang].lead||'';document.title=h+' | PhilosAI';[['meta[name=description]',d],['meta[property="og:title"]',h],['meta[property="og:description"]',d]].forEach(function(x){var m=document.querySelector(x[0]);if(m&&x[1])m.setAttribute('content',x[1]);});})();document.documentElement.dir=RTL[lang]?'rtl':'ltr';
@@ -852,7 +856,8 @@ body.deckmode .nav,body.deckmode .burger{display:none!important}
   var nav=(navigator.language||'ro').slice(0,2).toLowerCase();
   window.__L=L;
   var st=null;try{st=localStorage.getItem('philosai-lang');}catch(x){}
-  set(L[q]?q:(L[st]?st:(L[nav]?nav:'ro')));window.__inited=true;
+  var has=function(k){return typeof k==='string'&&Object.prototype.hasOwnProperty.call(L,k);};
+  set(has(q)?q:(has(st)?st:(has(nav)?nav:'ro')));window.__inited=true;
 
   var burger=document.getElementById('burger'),menu=document.getElementById('nav');
   burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false');});
