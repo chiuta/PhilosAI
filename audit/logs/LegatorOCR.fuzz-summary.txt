@@ -1,0 +1,15 @@
+## fuzz_cli: python3 scripts/fuzz_cli.py --bin target/release/legatorocr --runs 400 --seed 1
+EXIT=0
+## fuzz_cli2: python3 scripts/fuzz_cli.py --bin target/release/legatorocr --runs 400 --seed 20261212
+EXIT=0
+## fuzz_extreme_rel: cargo test --release --locked -p legatorocr-core --test fuzz_extreme
+EXIT=0
+## fuzz_extreme_dbg: cargo test --locked -p legatorocr-core --test fuzz_extreme
+EXIT=0
+## fuzz_inputs: cargo test --release --locked -p legatorocr-engine --test fuzz_inputs
+EXIT=0
+## fuzz_pdf_jpx: cargo test --release --locked -p legatorocr-pdf
+EXIT=0
+## fuzz_export: cargo test --release --locked -p legatorocr-engine --test fuzz_export
+EXIT=0
+ALLDONE

@@ -1,0 +1,136 @@
+# CartaColibri pass p2  2026-12-12T12:38:50Z  42d1188
+## cargo build --workspace --all-targets --locked
+   Compiling dirs-sys v0.5.0
+   Compiling idna v1.1.0
+   Compiling form_urlencoded v1.2.3
+   Compiling lock_api v0.4.14
+   Compiling dlopen2_derive v0.4.3
+   Compiling dpi v0.1.2
+   Compiling raw-window-handle v0.6.2
+   Compiling wry v0.57.3
+   Compiling dlopen2 v0.8.2
+   Compiling parking_lot v0.12.5
+   Compiling url v2.5.9
+   Compiling crossbeam-channel v0.5.17
+   Compiling dbus v0.9.12
+   Compiling dirs v7.0.0
+   Compiling gdkwayland-sys v0.18.2
+   Compiling cartacolibri v0.2.0-alpha.15 (/home/user/w/CartaColibri)
+   Compiling gdk-pixbuf v0.18.5
+   Compiling pango v0.18.3
+   Compiling soup3 v0.5.0
+   Compiling gdk v0.18.2
+   Compiling gdkx11 v0.18.2
+   Compiling webkit2gtk v2.0.2
+   Compiling tao v0.37.3
+   Compiling cartacolibri-browser v0.2.0-alpha.15 (/home/user/w/CartaColibri/browser)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 32s
+EXIT=0
+## cargo test --workspace --locked
+
+running 14 tests
+test tests::file_names_cannot_escape ... ok
+test tests::navigation_policy_blocks_dangerous_schemes ... ok
+test tests::offered_set_is_bounded_and_forged_ipc_for_unknown_tab_is_dropped ... ok
+test tests::normalize_only_yields_http ... ok
+test tests::origin_policy ... ok
+test tests::popups_are_throttled ... ok
+test tests::colors_ids_and_local_hosts ... ok
+test tests::rejects_forgeries_and_replays ... ok
+test tests::reload_starts_a_new_document_and_retires_the_old ... ok
+test tests::secrets_are_random_and_hex ... ok
+test tests::trackers_trailing_dot_and_ipv6 ... ok
+test tests::fields_are_clamped ... ok
+test tests::redaction_and_truncation_are_char_safe ... ok
+test tests::rate_limits_and_size ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+   Doc-tests cartacolibri
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+EXIT=0
+## cargo clippy --workspace --all-targets --locked -- -D warnings
+    Checking atk v0.18.2
+    Checking time v0.3.55
+    Checking javascriptcore-rs v1.1.2
+    Checking form_urlencoded v1.2.3
+    Checking lock_api v0.4.14
+    Checking raw-window-handle v0.6.2
+    Checking dpi v0.1.2
+    Checking parking_lot v0.12.5
+   Compiling wry v0.57.3
+    Checking dlopen2 v0.8.2
+    Checking cookie v0.18.3
+    Checking url v2.5.9
+    Checking crossbeam-channel v0.5.17
+    Checking dbus v0.9.12
+    Checking dirs v7.0.0
+    Checking gdkwayland-sys v0.18.2
+    Checking gdk-pixbuf v0.18.5
+    Checking pango v0.18.3
+    Checking soup3 v0.5.0
+    Checking gdk v0.18.2
+    Checking gdkx11 v0.18.2
+    Checking webkit2gtk v2.0.2
+    Checking tao v0.37.3
+    Checking cartacolibri-browser v0.2.0-alpha.15 (/home/user/w/CartaColibri/browser)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 40s
+EXIT=0
+## cargo audit
+Title:     proc-macro-error is unmaintained
+Date:      2024-09-01
+ID:        RUSTSEC-2024-0370
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0370
+Solution:  No fixed upgrade is available!
+
+Crate:     ttf-parser
+Version:   0.25.1
+Warning:   unmaintained
+Title:     `ttf-parser` is unmaintained
+Date:      2026-06-28
+ID:        RUSTSEC-2026-0192
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0192
+Solution:  No fixed upgrade is available!
+
+Crate:     glib
+Version:   0.18.5
+Warning:   unsound
+Title:     Unsoundness in `Iterator` and `DoubleEndedIterator` impls for `glib::VariantStrIter`
+Date:      2024-03-30
+ID:        RUSTSEC-2024-0429
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0429
+Solution:  Upgrade to >=0.20.0 (patched)
+
+warning: 3 allowed warnings found
+EXIT=0
+## cargo deny check
+          ├── rustls v0.23.46
+          │   └── ureq v3.5.2
+          │       └── cartacolibri v0.2.0-alpha.15
+          └── rustls-webpki v0.103.17
+              └── rustls v0.23.46 (*)
+    ├ windows-sys v0.61.2
+      ├── anstyle-query v1.1.5
+      │   └── anstream v1.0.0
+      │       └── clap_builder v4.6.7
+      │           └── clap v4.6.9
+      │               ├── cartacolibri v0.2.0-alpha.15
+      │               └── clap_complete v4.6.12
+      │                   └── cartacolibri v0.2.0-alpha.15 (*)
+      ├── anstyle-wincon v3.0.11
+      │   └── anstream v1.0.0 (*)
+      ├── errno v0.3.15
+      │   └── rustix v1.1.6
+      │       └── tempfile v3.27.0
+      │           └── (dev) cartacolibri v0.2.0-alpha.15 (*)
+      ├── rustix v1.1.6 (*)
+      ├── tempfile v3.27.0 (*)
+      └── zip v9.8.2
+          └── cartacolibri v0.2.0-alpha.15 (*)
+
+advisories ok, bans ok, licenses ok, sources ok
+EXIT=0

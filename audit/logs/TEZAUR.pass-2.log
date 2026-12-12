@@ -1,0 +1,134 @@
+# TEZAUR pass p2  2026-12-12T12:42:08Z  3efcfd5
+## cargo build --workspace --all-targets --locked
+   Compiling lopdf v0.42.0
+   Compiling clap_derive v4.6.7
+   Compiling webpki-roots v0.26.11
+   Compiling euclid v0.20.14
+   Compiling url v2.5.9
+   Compiling adobe-cmap-parser v0.4.1
+   Compiling type1-encoding-parser v0.1.1
+   Compiling same-file v1.0.6
+   Compiling base64 v0.22.1
+   Compiling typed-path v0.13.0
+   Compiling postscript v0.14.1
+   Compiling ascii v1.1.0
+   Compiling httpdate v1.0.3
+   Compiling cff-parser v0.2.0
+   Compiling chunked_transfer v1.5.0
+   Compiling tiny_http v0.12.0 (/home/user/w/TEZAUR/vendor/tiny_http)
+   Compiling pdf-extract v0.12.1
+   Compiling zip v9.1.3
+   Compiling ureq v2.12.1
+   Compiling walkdir v2.5.0
+   Compiling clap v4.6.7
+   Compiling bincode v1.3.3
+   Compiling unicode-segmentation v1.13.3
+   Compiling tezaur v0.6.0 (/home/user/w/TEZAUR)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 56s
+EXIT=0
+## cargo test --workspace --locked
+test tests::oai_output_never_silently_overwrites ... ok
+test tests::repl_lines_parse_into_commands ... ok
+test tests::splits_quoted_args_and_keeps_windows_paths ... ok
+test unitext::tests::composed_and_decomposed_accents_agree ... ok
+test unitext::tests::decimal_numbers_keep_their_dot ... ok
+test unitext::tests::edge_inputs ... ok
+test unitext::tests::hyphenated_compounds_are_separate_words ... ok
+test unitext::tests::ligatures_are_expanded ... ok
+test unitext::tests::positions_count_short_words ... ok
+test unitext::tests::s_and_t_with_comma_or_cedilla_fold_together ... ok
+test unitext::tests::soft_hyphen_is_removed_inside_words ... ok
+test verify::tests::finds_cited_sentences ... ok
+test verify::tests::parses_scores_in_various_shapes ... ok
+test verify::tests::parses_verdicts ... ok
+test verify::tests::reranks_stably_and_gives_up_on_garbage ... ok
+test xmlmini::tests::entities_are_never_expanded_beyond_the_predefined ... ok
+test unitext::tests::apostrophe_keeps_one_word_and_adds_parts ... ok
+test xmlmini::tests::reads_nested_elements_and_namespaces ... ok
+test xmlmini::tests::rejects_broken_documents ... ok
+test xmlmini::tests::many_ampersands_are_linear ... ok
+test bibtex::tests::large_files_load_in_linear_time ... ok
+test mesh::tests::beacon_answers_probe ... ok
+
+test result: ok. 237 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.28s
+
+EXIT=0
+## cargo clippy --workspace --all-targets --locked -- -D warnings
+    Checking euclid v0.20.14
+    Checking lopdf v0.42.0
+    Checking serde_json v1.0.157
+    Checking url v2.5.9
+    Checking type1-encoding-parser v0.1.1
+    Checking adobe-cmap-parser v0.4.1
+    Checking chunked_transfer v1.5.0
+    Checking cff-parser v0.2.0
+    Checking postscript v0.14.1
+    Checking same-file v1.0.6
+    Checking httpdate v1.0.3
+    Checking typed-path v0.13.0
+    Checking ascii v1.1.0
+    Checking base64 v0.22.1
+    Checking tiny_http v0.12.0 (/home/user/w/TEZAUR/vendor/tiny_http)
+    Checking ureq v2.12.1
+    Checking zip v9.1.3
+    Checking walkdir v2.5.0
+    Checking clap v4.6.7
+    Checking anyhow v1.0.104
+    Checking bincode v1.3.3
+    Checking unicode-segmentation v1.13.3
+    Checking pdf-extract v0.12.1
+    Checking tezaur v0.6.0 (/home/user/w/TEZAUR)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 35.37s
+EXIT=0
+## cargo audit
+    Fetching advisory database from `https://github.com/RustSec/advisory-db.git`
+      Loaded 1641 security advisories (from /root/.cargo/advisory-db)
+    Updating crates.io index
+    Scanning Cargo.lock for vulnerabilities (171 crate dependencies)
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     ttf-parser
+Version:   0.25.1
+Warning:   unmaintained
+Title:     `ttf-parser` is unmaintained
+Date:      2026-06-28
+ID:        RUSTSEC-2026-0192
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0192
+Solution:  No fixed upgrade is available!
+
+warning: 2 allowed warnings found
+EXIT=0
+## cargo deny check
+
+error[unmaintained]: Bincode is unmaintained
+   ┌─ /home/user/w/TEZAUR/Cargo.lock:13:1
+   │
+13 │ bincode 1.3.3 registry+https://github.com/rust-lang/crates.io-index
+   │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmaintained advisory detected
+   │
+   ├ ID: RUSTSEC-2025-0141
+   ├ Advisory: https://rustsec.org/advisories/RUSTSEC-2025-0141
+   ├ Due to a doxxing and harassment incident, the bincode team has taken the decision to cease development permanently.
+     
+     The team considers version 1.3.3 a complete version of bincode that is not in need of any updates.
+     
+     ## Alternatives to consider
+     
+     * [wincode](https://crates.io/crates/wincode)
+     * [postcard](https://crates.io/crates/postcard)
+     * [bitcode](https://crates.io/crates/bitcode)
+     * [rkyv](https://crates.io/crates/rkyv)
+   ├ Announcement: https://git.sr.ht/~stygianentity/bincode/tree/v3.0/item/README.md
+   ├ Solution: No safe upgrade is available!
+   ├ bincode v1.3.3
+     └── tezaur v0.6.0
+
+advisories FAILED, bans ok, licenses FAILED, sources ok
+EXIT=5

@@ -1,0 +1,60 @@
+# PORUMBEL pass p2  2026-12-12T12:46:55Z  7d5a4ac
+## cargo build --workspace --all-targets --locked
+    Blocking waiting for file lock on package cache
+   Compiling porumbel v0.2.0-alpha.6 (/home/user/w/PORUMBEL)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 12.32s
+EXIT=0
+## cargo test --workspace --locked
+running 2 tests
+test doctor_ok_without_adb ... ok
+test doctor_fails_when_adb_is_missing ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/integration.rs (target/debug/deps/integration-c0c01549f079fe13)
+
+running 7 tests
+test unix_only::adb_reports_no_phone ... ok
+test proof_endpoint_shows_knowledge_of_the_token_without_leaking_it ... ok
+test watched_folder_copy_and_move ... ok
+test unix_only::open_in_legatorocr_gets_the_session_folder ... ok
+test unix_only::adb_baseline_stability_and_delete ... ok
+test panel_api_and_csrf_rules ... ok
+test webdav_upload_flow ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.93s
+
+   Doc-tests porumbel
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+EXIT=0
+## cargo clippy --workspace --all-targets --locked -- -D warnings
+    Checking porumbel v0.2.0-alpha.6 (/home/user/w/PORUMBEL)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.43s
+EXIT=0
+## cargo audit
+    Fetching advisory database from `https://github.com/RustSec/advisory-db.git`
+      Loaded 1641 security advisories (from /root/.cargo/advisory-db)
+    Updating crates.io index
+    Scanning Cargo.lock for vulnerabilities (1 crate dependencies)
+EXIT=0
+## cargo deny check
+2026-12-12 12:47:25 [WARN] unable to find a config path, falling back to default config
+error[rejected]: failed to satisfy license requirements
+  ┌─ /home/user/w/PORUMBEL/Cargo.toml:6:12
+  │
+6 │ license = "Apache-2.0"
+  │            ━━━━━━━━━━
+  │            │
+  │            rejected: license is not explicitly allowed
+  │
+  ├ Apache-2.0 - Apache License 2.0:
+  ├   - OSI approved
+  ├   - FSF Free/Libre
+  ├ porumbel v0.2.0-alpha.6
+
+advisories ok, bans ok, licenses FAILED, sources ok
+EXIT=4

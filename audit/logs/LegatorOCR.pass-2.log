@@ -1,0 +1,115 @@
+# LegatorOCR pass p2  2026-12-12T12:46:55Z  e67b7c9
+## cargo build --workspace --all-targets --locked
+   Compiling accesskit v0.25.2
+   Compiling xkbcommon-dl v0.4.2
+   Compiling wayland-protocols-plasma v0.3.12
+   Compiling glutin v0.32.3
+   Compiling itertools v0.15.0
+   Compiling smol_str v0.2.2
+   Compiling dpi v0.1.2
+   Compiling egui v0.37.0
+   Compiling glutin-winit v0.5.0
+   Compiling x11rb v0.13.2
+   Compiling rfd v0.18.0
+   Compiling litrs v1.0.1
+   Compiling glow v0.17.0
+   Compiling web-time v1.1.0
+   Compiling egui_glow v0.37.0
+   Compiling document-features v0.2.12
+   Compiling pollster v1.0.1
+   Compiling static_assertions v1.1.0
+   Compiling egui-winit v0.37.0
+   Compiling sys-locale v0.3.2
+   Compiling eframe v0.37.0
+   Compiling legatorocr-cli v0.2.0-pre.81 (/home/user/w/LegatorOCR/crates/legatorocr-cli)
+   Compiling legatorocr-gui v0.2.0-pre.81 (/home/user/w/LegatorOCR/crates/legatorocr-gui)
+   Compiling legatorocr-wasm v0.2.0-pre.81 (/home/user/w/LegatorOCR/crates/legatorocr-wasm)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3m 27s
+EXIT=0
+## cargo test --workspace --locked
+
+   Doc-tests legatorocr_nocr
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests legatorocr_ocr
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests legatorocr_pdf
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests legatorocr_wasm
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+EXIT=0
+## cargo clippy --workspace --all-targets --locked -- -D warnings
+    Checking xkbcommon-dl v0.4.2
+    Checking wayland-protocols-plasma v0.3.12
+    Checking itertools v0.15.0
+    Checking smol_str v0.2.2
+    Checking dpi v0.1.2
+    Checking glutin_glx_sys v0.6.1
+    Checking glutin_egl_sys v0.7.1
+    Checking glutin v0.32.3
+    Checking glow v0.17.0
+    Checking egui v0.37.0
+    Checking web-time v1.1.0
+    Checking pollster v1.0.1
+    Checking static_assertions v1.1.0
+    Checking rfd v0.18.0
+    Checking sys-locale v0.3.2
+    Checking legatorocr-cli v0.2.0-pre.81 (/home/user/w/LegatorOCR/crates/legatorocr-cli)
+    Checking egui_glow v0.37.0
+    Checking x11rb v0.13.2
+    Checking legatorocr-wasm v0.2.0-pre.81 (/home/user/w/LegatorOCR/crates/legatorocr-wasm)
+    Checking winit v0.30.13
+    Checking egui-winit v0.37.0
+    Checking glutin-winit v0.5.0
+    Checking eframe v0.37.0
+    Checking legatorocr-gui v0.2.0-pre.81 (/home/user/w/LegatorOCR/crates/legatorocr-gui)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 46.23s
+EXIT=0
+## cargo audit
+    Fetching advisory database from `https://github.com/RustSec/advisory-db.git`
+      Loaded 1641 security advisories (from /root/.cargo/advisory-db)
+    Updating crates.io index
+    Scanning Cargo.lock for vulnerabilities (354 crate dependencies)
+EXIT=0
+## cargo deny check
+     │   │   ├── legatorocr-cli v0.2.0-pre.81 (*)
+     │   │   ├── legatorocr-engine v0.2.0-pre.81 (*)
+     │   │   ├── legatorocr-gui v0.2.0-pre.81 (*)
+     │   │   ├── legatorocr-nocr v0.2.0-pre.81
+     │   │   │   ├── legatorocr-engine v0.2.0-pre.81 (*)
+     │   │   │   └── legatorocr-ocr v0.2.0-pre.81
+     │   │   │       └── legatorocr-engine v0.2.0-pre.81 (*)
+     │   │   ├── legatorocr-ocr v0.2.0-pre.81 (*)
+     │   │   ├── legatorocr-pdf v0.2.0-pre.81
+     │   │   │   ├── (dev) legatorocr-cli v0.2.0-pre.81 (*)
+     │   │   │   └── legatorocr-engine v0.2.0-pre.81 (*)
+     │   │   └── legatorocr-wasm v0.2.0-pre.81
+     │   ├── legatorocr-engine v0.2.0-pre.81 (*)
+     │   ├── legatorocr-gui v0.2.0-pre.81 (*)
+     │   ├── legatorocr-nocr v0.2.0-pre.81 (*)
+     │   ├── legatorocr-ocr v0.2.0-pre.81 (*)
+     │   ├── legatorocr-pdf v0.2.0-pre.81 (*)
+     │   ├── legatorocr-wasm v0.2.0-pre.81 (*)
+     │   └── rqrr v0.11.0
+     │       └── legatorocr-engine v0.2.0-pre.81 (*)
+     └── tiff v0.11.3
+         ├── image v0.25.10 (*)
+         └── legatorocr-engine v0.2.0-pre.81 (*)
+
+advisories ok, bans ok, licenses FAILED, sources ok
+EXIT=4
