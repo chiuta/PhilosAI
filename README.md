@@ -24,3 +24,9 @@ Third-party components keep their own licences. Language and speech models you d
 The page is a single static file, `index.html`, with no cookies and no external requests. Each language's texts are also in `i18n/<code>.json`; make any correction in both places.
 
 The translations in crh, rmy, rue, yi, la and eo are provisional and await review by native speakers.
+
+## Quality and security
+
+- The site ships a strict `Content-Security-Policy` (`default-src 'none'`, scripts and styles only from the site itself or by SHA-256 hash, `connect-src 'self'`, `form-action 'none'`, `base-uri 'none'`).
+- No cookies, no analytics, no third-party scripts or fonts. The only thing stored in the browser is the chosen language (`localStorage`, key `philosai-lang`).
+- Vulnerability reports: see [SECURITY.md](SECURITY.md).
