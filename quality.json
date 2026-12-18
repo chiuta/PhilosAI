@@ -13,5 +13,16 @@
    "27 languages, canonical, hreflang, JSON-LD, sitemap, robots, PWA manifest",
    "Referrer: no-referrer; base-uri, form-action and object-src disabled"
   ]
+ },
+ "tool": "Lighthouse 12.8.2",
+ "scores": {
+  "perf": 97,
+  "a11y": 98,
+  "bp": 100,
+  "seo": 100
+ },
+ "note": {
+  "ro": "emulare mobil, rețea 4G încetinită, server local fără compresie",
+  "en": "mobile emulation, throttled 4G, local server without compression"
  }
 }
