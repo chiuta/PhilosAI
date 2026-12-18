@@ -1,0 +1,23 @@
+{
+ "name": "PhilosAI — CARTA-Colibri",
+ "short_name": "PhilosAI",
+ "description": "CARTA-Colibri: bibliotecă locală cu A.I. și unelte, fără cloud extern și fără urmărire.",
+ "lang": "ro",
+ "start_url": "/",
+ "scope": "/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#005a9c",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

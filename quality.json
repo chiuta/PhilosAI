@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-18",
+ "measures": {
+  "ro": [
+   "CSP strictă: scripturi doar cu hash SHA-256 sau de pe acest domeniu, fără „unsafe-inline”",
+   "Fără cookie-uri, fără urmărire sau analiză, fără resurse de la terți",
+   "27 de limbi, canonical, hreflang, JSON-LD, sitemap, robots, manifest PWA",
+   "Referrer: no-referrer; base-uri, form-action și object-src dezactivate"
+  ],
+  "en": [
+   "Strict CSP: scripts only via SHA-256 hash or same origin, no 'unsafe-inline'",
+   "No cookies, tracking, analytics or third-party resources",
+   "27 languages, canonical, hreflang, JSON-LD, sitemap, robots, PWA manifest",
+   "Referrer: no-referrer; base-uri, form-action and object-src disabled"
+  ]
+ }
+}
